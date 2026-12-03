@@ -1,1 +1,66 @@
-{}
+{
+  "aarlas": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 429",
+    "name": "Aarlas",
+    "strikes": 1,
+    "url": "https://www.arlas.online"
+  },
+  "iniotaku": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 429",
+    "name": "IniOtaku",
+    "strikes": 1,
+    "url": "https://www.iniotaku2.com"
+  },
+  "komiknesia": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 525",
+    "name": "KomikNesia",
+    "strikes": 1,
+    "url": "https://v2.komiknesiaku.com"
+  },
+  "lepoytl": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 429",
+    "name": "LepoyTL",
+    "strikes": 1,
+    "url": "https://www.lepoytl.my.id"
+  },
+  "lightsaberscanlation": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 429",
+    "name": "Lightsaber Scanlation",
+    "strikes": 1,
+    "url": "https://lsscanlation.blogspot.com"
+  },
+  "mangalay": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "HTTP 429",
+    "name": "Mangalay",
+    "strikes": 1,
+    "url": "http://mangalay.blogspot.com"
+  },
+  "omicaso": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "The read operation timed out",
+    "name": "Omicaso",
+    "strikes": 1,
+    "url": "https://omicaso.org"
+  },
+  "pramramadhan": {
+    "first_dead": "2026-12-03",
+    "last_dead": "2026-12-03",
+    "last_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+    "name": "Pramramadhan",
+    "strikes": 1,
+    "url": "https://01.pramramadhan.my.id"
+  }
+}
