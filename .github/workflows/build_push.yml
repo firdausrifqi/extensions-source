@@ -12,6 +12,7 @@ on:
       - '!.github/scripts/audit-packages.py'
       - '!.github/scripts/auto-update-domains.py'
       - '!.github/scripts/cleanup-releases.py'
+      - '!.github/scripts/dead-strikes.json'
       - '.github/workflows/build_push.yml'
   workflow_dispatch:
     inputs:

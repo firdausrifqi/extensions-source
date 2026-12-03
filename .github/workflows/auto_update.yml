@@ -14,6 +14,10 @@ on:
         description: Run live domain checker and auto-updater on src/id/*
         type: boolean
         default: true
+      delete_threshold:
+        description: Consecutive failed checks before deleting a dead extension (14 = 7 days, 0 = disable)
+        type: number
+        default: 14
 
 permissions:
   contents: write
@@ -30,6 +34,7 @@ jobs:
     timeout-minutes: 15
     outputs:
       changed: ${{ steps.push.outputs.changed }}
+      build_needed: ${{ steps.push.outputs.build_needed }}
       head_sha: ${{ steps.push.outputs.head_sha }}
     steps:
       - name: Checkout main branch
@@ -71,6 +76,7 @@ jobs:
             ".github/scripts/publish-repo.py"
             ".github/scripts/find-base-sha.py"
             ".github/scripts/auto-update-domains.py"
+            ".github/scripts/dead-strikes.json"
           )
 
           if [ "$MERGE_STATUS" -ne 0 ]; then
@@ -111,14 +117,22 @@ jobs:
             git merge --abort 2>/dev/null || true
           fi
 
-      - name: Auto-check and heal Indonesian domains
+      - name: Auto-check, heal, and prune dead Indonesian domains
         if: ${{ inputs.check_domains != false }}
         run: |
-          python -u .github/scripts/auto-update-domains.py
-          if ! git diff --quiet src/id; then
-            CHANGED_EXTS=$(git diff --name-only src/id | awk -F/ '{print $3}' | sort -u | paste -sd ', ' -)
-            git add src/id
-            git commit -m "Auto-update Indonesian domains: ${CHANGED_EXTS}"
+          THRESHOLD="${{ inputs.delete_threshold }}"
+          if [ -z "$THRESHOLD" ]; then
+            THRESHOLD=14
+          fi
+          python -u .github/scripts/auto-update-domains.py --delete-threshold "$THRESHOLD"
+          if [ -n "$(git status --porcelain src/id .github/scripts/dead-strikes.json)" ]; then
+            CHANGED_EXTS=$(git status --porcelain src/id | awk '{print $2}' | awk -F/ '{print $3}' | sort -u | paste -sd ', ' -)
+            git add -A src/id .github/scripts/dead-strikes.json
+            if [ -n "$CHANGED_EXTS" ]; then
+              git commit -m "Auto-update/prune Indonesian extensions: ${CHANGED_EXTS}"
+            else
+              git commit -m "Update dead-domain strike tracker"
+            fi
           fi
 
       - id: push
@@ -127,19 +141,26 @@ jobs:
           LOCAL_SHA=$(git rev-parse HEAD)
           REMOTE_SHA=$(git rev-parse origin/main)
           if [ "$LOCAL_SHA" != "$REMOTE_SHA" ]; then
+            NON_STRIKE_CHANGES=$(git diff --name-only "$REMOTE_SHA" "$LOCAL_SHA" -- ':!.github/scripts/dead-strikes.json')
             git push origin main
             echo "changed=true" >> "$GITHUB_OUTPUT"
+            if [ -n "$NON_STRIKE_CHANGES" ]; then
+              echo "build_needed=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "build_needed=false" >> "$GITHUB_OUTPUT"
+            fi
             echo "head_sha=$LOCAL_SHA" >> "$GITHUB_OUTPUT"
           else
             echo "No changes to push"
             echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "build_needed=false" >> "$GITHUB_OUTPUT"
             echo "head_sha=$LOCAL_SHA" >> "$GITHUB_OUTPUT"
           fi
 
   build-and-publish:
     name: Build & publish updated extensions
     needs: sync-and-update
-    if: needs.sync-and-update.outputs.changed == 'true'
+    if: needs.sync-and-update.outputs.build_needed == 'true'
     uses: ./.github/workflows/build_push.yml
     with:
       ref: ${{ needs.sync-and-update.outputs.head_sha }}

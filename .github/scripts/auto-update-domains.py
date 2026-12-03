@@ -16,8 +16,11 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import datetime
+import json
 import os
 import re
+import shutil
 import ssl
 import urllib.error
 import urllib.parse
@@ -26,6 +29,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 SRC_ID_DIR = Path("src/id")
+STRIKES_FILE = Path(".github/scripts/dead-strikes.json")
+DEFAULT_DELETE_THRESHOLD = 14  # 14 consecutive 12-hour failures = 7 full days dead
+MAX_DEAD_FOR_STRIKES = 20  # Circuit breaker: skip strike/delete if runner network looks down
 TIMEOUT_SECONDS = 12
 MAX_WORKERS = 16
 
@@ -452,17 +458,43 @@ def check_extension(ext_dir: Path) -> dict:
     }
 
 
+def load_strikes() -> dict[str, dict]:
+    if STRIKES_FILE.is_file():
+        try:
+            data = json.loads(STRIKES_FILE.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            pass
+    return {}
+
+
+def save_strikes(strikes: dict[str, dict]) -> None:
+    STRIKES_FILE.write_text(
+        json.dumps(strikes, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Auto-check and update Indonesian extension domains.")
-    parser.add_argument("--dry-run", action="store_true", help="Check only; do not modify files.")
+    parser = argparse.ArgumentParser(description="Auto-check, update, and prune dead Indonesian extensions.")
+    parser.add_argument("--dry-run", action="store_true", help="Check only; do not modify or delete files.")
+    parser.add_argument(
+        "--delete-threshold",
+        type=int,
+        default=DEFAULT_DELETE_THRESHOLD,
+        help="Consecutive failed checks before deleting a dead extension (0 disables auto-delete).",
+    )
     args = parser.parse_args()
 
     ext_dirs = sorted(d for d in SRC_ID_DIR.iterdir() if d.is_dir() and (d / "build.gradle.kts").is_file())
+    existing_names = {d.name for d in ext_dirs}
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
         results = list(ex.map(check_extension, ext_dirs))
 
     updated: list[dict] = []
     dead: list[dict] = []
+    deleted: list[dict] = []
     warnings: list[dict] = []
     ok_count = 0
 
@@ -482,13 +514,62 @@ def main() -> None:
         elif st.startswith("WARN_"):
             warnings.append(r)
 
-    print(f"Checked {len(ext_dirs)} Indonesian extensions: {ok_count} healthy, {len(updated)} updated, {len(dead)} dead, {len(warnings)} warnings")
+    # Track consecutive dead strikes & auto-delete persistently dead extensions
+    strikes = {k: v for k, v in load_strikes().items() if k in existing_names}
+    today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+
+    if len(dead) <= MAX_DEAD_FOR_STRIKES:
+        # Reset strikes for healthy or healed extensions
+        for r in results:
+            if r["status"] != "DEAD":
+                strikes.pop(r["dir"], None)
+
+        remaining_dead: list[dict] = []
+        for r in dead:
+            entry = strikes.get(r["dir"], {"strikes": 0, "first_dead": today})
+            count = int(entry.get("strikes", 0)) + 1
+            first_dead = entry.get("first_dead", today)
+            r["strikes"] = count
+            r["first_dead"] = first_dead
+
+            if args.delete_threshold > 0 and count >= args.delete_threshold:
+                if not args.dry_run:
+                    shutil.rmtree(SRC_ID_DIR / r["dir"])
+                strikes.pop(r["dir"], None)
+                deleted.append(r)
+            else:
+                strikes[r["dir"]] = {
+                    "name": r["name"],
+                    "url": r["old_url"],
+                    "strikes": count,
+                    "first_dead": first_dead,
+                    "last_dead": today,
+                    "last_error": r["detail"],
+                }
+                remaining_dead.append(r)
+        dead = remaining_dead
+
+        if not args.dry_run:
+            save_strikes(strikes)
+    else:
+        print(
+            f"[CIRCUIT BREAKER] {len(dead)} sites failed (> {MAX_DEAD_FOR_STRIKES}); "
+            "skipping dead-strike updates and auto-deletion to protect against transient network outages."
+        )
+
+    print(
+        f"Checked {len(ext_dirs)} Indonesian extensions: {ok_count} healthy, "
+        f"{len(updated)} updated, {len(deleted)} deleted, {len(dead)} dead, {len(warnings)} warnings"
+    )
     for r in updated:
         print(f"  [UPDATED] {r['name']} ({r['dir']}): {r['old_url']} -> {r['new_url']} ({r['ver_change']}) | {r['detail']}")
+    for r in deleted:
+        print(f"  [DELETED] {r['name']} ({r['dir']}): {r['old_url']} | dead {r['strikes']}x since {r['first_dead']} ({r['detail']})")
     for r in warnings:
         print(f"  [WARN]    {r['name']} ({r['dir']}): {r['old_url']} | {r['detail']}")
     for r in dead:
-        print(f"  [DEAD]    {r['name']} ({r['dir']}): {r['old_url']} | {r['detail']}")
+        st_info = f" [strike {r['strikes']}/{args.delete_threshold}]" if "strikes" in r else ""
+        print(f"  [DEAD]    {r['name']} ({r['dir']}): {r['old_url']}{st_info} | {r['detail']}")
 
     summary_file = os.getenv("GITHUB_STEP_SUMMARY")
     if summary_file:
@@ -497,7 +578,8 @@ def main() -> None:
             f"- **Total checked:** {len(ext_dirs)}",
             f"- **Healthy (OK / CF):** {ok_count}",
             f"- **Auto-updated:** {len(updated)}",
-            f"- **Unreachable / Dead:** {len(dead)}",
+            f"- **Auto-deleted (persistently dead):** {len(deleted)}",
+            f"- **Dead (tracking strikes):** {len(dead)}",
             "",
         ]
         if updated:
@@ -507,12 +589,20 @@ def main() -> None:
             for r in updated:
                 lines.append(f"| {r['name']} | `{r['old_url']}` | `{r['new_url']}` | {r['ver_change']} | {r['detail']} |")
             lines.append("")
+        if deleted:
+            lines.append("### Auto-Deleted Dead Extensions")
+            lines.append("| Extension | URL | Dead Since | Strikes | Last Error |")
+            lines.append("|---|---|---|---|---|")
+            for r in deleted:
+                lines.append(f"| {r['name']} | `{r['old_url']}` | {r['first_dead']} | {r['strikes']} | {r['detail']} |")
+            lines.append("")
         if dead:
-            lines.append("### Unreachable / Dead Domains")
-            lines.append("| Extension | URL | Error |")
-            lines.append("|---|---|---|")
+            lines.append("### Unreachable / Dead Domains (Tracking)")
+            lines.append("| Extension | URL | Strikes | Error |")
+            lines.append("|---|---|---|---|")
             for r in dead:
-                lines.append(f"| {r['name']} | `{r['old_url']}` | {r['detail']} |")
+                s_col = f"{r['strikes']}/{args.delete_threshold}" if "strikes" in r else "-"
+                lines.append(f"| {r['name']} | `{r['old_url']}` | {s_col} | {r['detail']} |")
             lines.append("")
         with open(summary_file, "a", encoding="utf-8") as sf:
             sf.write("\n".join(lines) + "\n")
