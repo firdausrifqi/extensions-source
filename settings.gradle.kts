@@ -51,10 +51,8 @@ File(rootDir, "lib-multisrc").eachDir { include("lib-multisrc:${it.name}") }
  * ======================================== HELPER FUNCTION ========================================
  */
 fun loadAllIndividualExtensions() {
-    File(rootDir, "src").eachDir { dir ->
-        dir.eachDir { subdir ->
-            include("src:${dir.name}:${subdir.name}")
-        }
+    File(rootDir, "src/id").eachDir { subdir ->
+        include("src:id:${subdir.name}")
     }
 }
 fun loadIndividualExtension(lang: String, name: String) {

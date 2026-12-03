@@ -7,6 +7,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+ALLOWED_LANGS = {"id"}
+
 EXTENSION_REGEX = re.compile(r"^src/(?P<lang>\w+)/(?P<extension>\w+)")
 MULTISRC_LIB_REGEX = re.compile(r"^lib-multisrc/(?P<multisrc>\w+)")
 LIB_REGEX = re.compile(r"^lib/(?P<lib>\w+)")
@@ -137,6 +139,8 @@ def resolve_ext(multisrcs: set[str], libs: set[str]) -> set[tuple[str, str]]:
     extensions = set()
 
     for lang in Path("src").iterdir():
+        if lang.name not in ALLOWED_LANGS:
+            continue
         for extension in lang.iterdir():
             build_file = extension / "build.gradle.kts"
             if not build_file.is_file():
@@ -171,6 +175,8 @@ def get_module_list(ref: str) -> tuple[list[str], list[str], list[str], bool]:
         elif match := EXTENSION_REGEX.search(file):
             lang = match.group("lang")
             extension = match.group("extension")
+            if lang not in ALLOWED_LANGS:
+                continue
             if Path("src", lang, extension).is_dir():
                 modules.add(f':src:{lang}:{extension}')
             deleted.add(resolve_module_suffix(ref, lang, extension))
@@ -220,6 +226,8 @@ def get_all_modules(ref: str) -> tuple[list[str], list[str]]:
     modules = []
     deleted = []
     for lang in Path("src").iterdir():
+        if lang.name not in ALLOWED_LANGS:
+            continue
         for extension in lang.iterdir():
             modules.append(f":src:{lang.name}:{extension.name}")
             deleted.append(resolve_module_suffix(ref, lang.name, extension.name))
