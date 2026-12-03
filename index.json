@@ -1193,20 +1193,20 @@
         "name": "Mangapoi",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangapoi",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangapoi-v1.6.6.apk",
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/3d72bed/tachiyomi-id.mangapoi-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangapoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangapoi-v1.6.6.jar"
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/3d72bed/tachiyomi-id.mangapoi-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "3996702149989218625",
             "name": "Mangapoi",
             "language": "id",
-            "homeUrl": "https://mangapoi.io"
+            "homeUrl": "https://mangapoi.cloud"
           }
         ]
       },
