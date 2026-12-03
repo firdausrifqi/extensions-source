@@ -59,13 +59,25 @@ def is_on_branch(sha: str) -> bool:
 
 
 def find_base_sha(repo: str, workflow: str, branch: str) -> str:
+    # Prefer the exact commit recorded on the published repo branch
+    published_sha = run_gh(
+        "api",
+        f"repos/{repo}/contents/last-built-sha.txt?ref=repo",
+        "-H",
+        "Accept: application/vnd.github.raw",
+        success_errors=("404", "not found"),
+    ).strip()
+    if len(published_sha) == 40 and is_on_branch(published_sha):
+        print(f"Last published SHA from repo branch: {published_sha}", file=sys.stderr)
+        return published_sha
+
     seen_runs = 0
     for page in range(1, MAX_PAGES + 1):
         runs = json.loads(
             run_gh(
                 "api",
                 f"repos/{repo}/actions/workflows/{workflow}/runs"
-                f"?branch={branch}&event=push&status=success"
+                f"?branch={branch}&status=success"
                 f"&per_page={PER_PAGE}&page={page}",
             )
         )["workflow_runs"]

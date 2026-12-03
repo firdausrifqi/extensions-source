@@ -1,0 +1,146 @@
+name: Auto Update Indonesian Domains
+
+on:
+  schedule:
+    # Runs twice daily at 00:00 and 12:00 UTC (07:00 and 19:00 WIB)
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+    inputs:
+      sync_upstream:
+        description: Pull latest fixes and domain updates from keiyoushi/extensions-source
+        type: boolean
+        default: true
+      check_domains:
+        description: Run live domain checker and auto-updater on src/id/*
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: auto-update-id-domains
+  cancel-in-progress: false
+
+jobs:
+  sync-and-update:
+    name: Sync upstream & auto-heal domains
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.push.outputs.changed }}
+      head_sha: ${{ steps.push.outputs.head_sha }}
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ github.token }}
+
+      - name: Configure git
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+
+      - name: Sync upstream keiyoushi/extensions-source
+        if: ${{ inputs.sync_upstream != false }}
+        run: |
+          git remote add upstream https://github.com/keiyoushi/extensions-source.git || git remote set-url upstream https://github.com/keiyoushi/extensions-source.git
+          git fetch upstream main
+
+          AHEAD=$(git rev-list --count HEAD..upstream/main)
+          echo "Upstream commits ahead: $AHEAD"
+          if [ "$AHEAD" -eq 0 ]; then
+            exit 0
+          fi
+
+          # Merge upstream cleanly; keep our fork CI config files on conflict, accept upstream for extension code
+          set +e
+          git merge --no-commit --no-ff upstream/main
+          MERGE_STATUS=$?
+          set -e
+
+          FORK_FILES=(
+            "settings.gradle.kts"
+            ".github/workflows/build_push.yml"
+            ".github/workflows/auto_update.yml"
+            ".github/scripts/generate-build-matrices.py"
+            ".github/scripts/github_utils.py"
+            ".github/scripts/publish-repo.py"
+            ".github/scripts/find-base-sha.py"
+            ".github/scripts/auto-update-domains.py"
+          )
+
+          if [ "$MERGE_STATUS" -ne 0 ]; then
+            CONFLICTS=$(git diff --name-only --diff-filter=U)
+            echo "Resolving merge conflicts:"
+            echo "$CONFLICTS"
+            for f in $CONFLICTS; do
+              IS_FORK=false
+              for ff in "${FORK_FILES[@]}"; do
+                if [ "$f" = "$ff" ]; then
+                  IS_FORK=true
+                  break
+                fi
+              done
+              if [ "$IS_FORK" = true ]; then
+                git checkout --ours -- "$f"
+              else
+                git checkout --theirs -- "$f"
+              fi
+              git add -- "$f"
+            done
+          fi
+
+          # Always ensure fork config and workflow files stay intact (GITHUB_TOKEN cannot push .github/workflows edits)
+          git rm -rf --ignore-unmatch .github/workflows
+          git checkout HEAD -- .github/workflows
+          git add .github/workflows
+          for ff in "${FORK_FILES[@]}"; do
+            if git cat-file -e "HEAD:$ff" 2>/dev/null; then
+              git checkout HEAD -- "$ff"
+              git add -- "$ff"
+            fi
+          done
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync upstream keiyoushi/extensions-source"
+          else
+            git merge --abort 2>/dev/null || true
+          fi
+
+      - name: Auto-check and heal Indonesian domains
+        if: ${{ inputs.check_domains != false }}
+        run: |
+          python -u .github/scripts/auto-update-domains.py
+          if ! git diff --quiet src/id; then
+            CHANGED_EXTS=$(git diff --name-only src/id | awk -F/ '{print $3}' | sort -u | paste -sd ', ' -)
+            git add src/id
+            git commit -m "Auto-update Indonesian domains: ${CHANGED_EXTS}"
+          fi
+
+      - id: push
+        name: Push updates if changed
+        run: |
+          LOCAL_SHA=$(git rev-parse HEAD)
+          REMOTE_SHA=$(git rev-parse origin/main)
+          if [ "$LOCAL_SHA" != "$REMOTE_SHA" ]; then
+            git push origin main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "head_sha=$LOCAL_SHA" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changes to push"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "head_sha=$LOCAL_SHA" >> "$GITHUB_OUTPUT"
+          fi
+
+  build-and-publish:
+    name: Build & publish updated extensions
+    needs: sync-and-update
+    if: needs.sync-and-update.outputs.changed == 'true'
+    uses: ./.github/workflows/build_push.yml
+    with:
+      ref: ${{ needs.sync-and-update.outputs.head_sha }}
+    secrets: inherit
