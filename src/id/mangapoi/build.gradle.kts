@@ -6,7 +6,7 @@ plugins {
 
 keiyoushi {
     name = "Mangapoi"
-    versionCode = 0
+    versionCode = 1
     contentWarning = ContentWarning.NSFW
     libVersion = "1.6"
     theme = "zmanga"
@@ -14,7 +14,7 @@ keiyoushi {
     source {
         lang = "id"
         baseUrl {
-            custom("https://mangapoi.io")
+            custom("https://mangapoi.cloud")
         }
     }
 
