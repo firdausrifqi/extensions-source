@@ -428,7 +428,7 @@ def check_extension(ext_dir: Path) -> dict:
             }
         return {"dir": ext_dir.name, "name": name, "old_url": url, "status": "OK", "detail": res.title}
 
-    if res.is_cf:
+    if res.is_cf or res.code in (401, 403, 429):
         return {"dir": ext_dir.name, "name": name, "old_url": url, "status": "CF_LIVE", "detail": res.error}
 
     # Strategy 3: Numbered subdomain probing if current domain is dead
