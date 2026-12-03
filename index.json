@@ -1148,27 +1148,6 @@
         ]
       },
       {
-        "name": "Mushinook",
-        "packageName": "eu.kanade.tachiyomi.extension.id.mangakuri",
-        "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangakuri-v1.6.42.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangakuri/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangakuri-v1.6.42.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8634079728231059906",
-            "name": "Mushinook",
-            "language": "id",
-            "homeUrl": "https://mushinook.org"
-          }
-        ]
-      },
-      {
         "name": "Mangalay",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangalay",
         "resources": {
