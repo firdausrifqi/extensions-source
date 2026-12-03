@@ -68,6 +68,7 @@ jobs:
           set -e
 
           FORK_FILES=(
+            "README.md"
             "settings.gradle.kts"
             ".github/workflows/build_push.yml"
             ".github/workflows/auto_update.yml"

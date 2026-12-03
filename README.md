@@ -1,53 +1,59 @@
-# Keiyoushi Extensions
+# ExtensionManhwa ID
 
-### Please give the repo a :star:
+> **Unofficial personal fork** of [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source), curated for personal use with Indonesian (`id`) and selected multi-language/English extensions. Non-commercial and open-source under **Apache License 2.0**.
 
-| Build                                                                                                                                                                               | Need Help?                                                                                                                                              |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [![CI](https://github.com/keiyoushi/extensions-source/actions/workflows/build_push.yml/badge.svg)](https://github.com/keiyoushi/extensions-source/actions/workflows/build_push.yml) | [![Discord](https://img.shields.io/discord/1193460528052453448.svg?label=discord&labelColor=7289da&color=2c2f33&style=flat)](https://discord.gg/3FbCpdKbdY) |
+## Usage (Mihon 0.20.1+)
 
-## Usage
-**If you are new to repository/extensions, please read the [Keiyoushi Getting Started guide](https://keiyoushi.github.io/docs/guides/getting-started#adding-the-extension-repo) first.**
+Add the following Extension Repo URL in **Browse → Extensions → Extension repos → Add**:
 
-* You can add our repo by visiting the [Keiyoushi Website](https://keiyoushi.github.io/add-repo)
-* Otherwise, copy & paste the following URL: https://github.com/keiyoushi/extensions/raw/repo/index.pb
+```text
+https://raw.githubusercontent.com/firdausrifqi/extensions-source/repo/index.pb
+```
 
-## Requests
+- **Signing Key Fingerprint (SHA-256):** `7af1612f520be5ffe0d49ae63239e93dd6bff70a43c9162e57c16d16bb1b5886`
+- If you previously installed an extension from another repo (such as Keiyoushi), uninstall the old extension first to avoid signature conflicts.
 
-To request a new source or bug fix, [create an issue](https://github.com/keiyoushi/extensions-source/issues/new/choose).
+## Summary of Modifications (Apache 2.0 §4b)
 
-Please note that creating an issue does not mean that the source will be added or fixed in a timely
-fashion, because the work is volunteer-based. Some sources may also be impossible to do or prohibitively
-difficult to maintain.
+Compared to upstream `keiyoushi/extensions-source`, this fork makes the following modifications:
 
-If you would like to see a request fulfilled and have the necessary skills to do so, consider contributing!
-Issues are up-for-grabs for any developer if there is no assigned user already.
+- **Curated build scope** (`settings.gradle.kts`, `.github/scripts/generate-build-matrices.py`, `.github/scripts/extra-extensions.txt`): builds all Indonesian (`src/id/*`) extensions plus a curated set of multi-language and English extensions.
+- **Self-hosted repo publishing** (`.github/workflows/build_push.yml`, `.github/scripts/publish-repo.py`, `.github/scripts/github_utils.py`, `.github/scripts/find-base-sha.py`): signs APKs with a personal keystore and publishes `index.pb`, `index.json`, and releases to the `repo` branch of this repository.
+- **Automated maintenance** (`.github/workflows/auto_update.yml`, `.github/scripts/auto-update-domains.py`, `.github/scripts/dead-strikes.json`): runs every 12 hours to sync upstream fixes from `keiyoushi/extensions-source`, check/update moved domains, and prune extensions that remain dead for 7 consecutive days.
+- **Domain updates**: updates specific broken/blocked Indonesian source base URLs (e.g. VoraToon).
 
-## Contributing
+## Credits & Attribution
 
-Contributions are welcome!
+All core architecture, themes, libraries, and extension source code originate from and are credited to:
 
-Check out the repo's [issue backlog](https://github.com/keiyoushi/extensions-source/issues) for source requests and bug reports.
+- **[Keiyoushi Extensions](https://github.com/keiyoushi/extensions-source)** and its maintainers/contributors
+- **Original Tachiyomi Extensions** contributors (`Copyright 2015 Javier Tomás` and contributors)
 
-## License
-
-    Copyright 2015 Javier Tomás
-
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
+If you want the official, full community extension repository, please use [Keiyoushi Extensions](https://keiyoushi.github.io/).
 
 ## Disclaimer
 
-This project does not have any affiliation with the content providers available.
+- This is an **unofficial personal fork** and is **not affiliated with, endorsed by, or maintained by Keiyoushi, Mihon, or Tachiyomi**.
+- **Do not** ask for support or report issues related to this fork in the official Keiyoushi or Mihon Discord servers or GitHub issue trackers.
+- This repository does not host any manga/manhwa content and has no affiliation with any content providers.
 
-This project is not affiliated with Mihon/Tachiyomi. Don't ask for help about these extensions at the
-official support means of Mihon/Tachiyomi. All credits to the codebase goes to the original contributors.
+## License
+
+```text
+Copyright 2015 Javier Tomás
+Modifications Copyright (c) Keiyoushi Contributors and firdausrifqi
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
+
+See [LICENSE](LICENSE) for the full license text.
