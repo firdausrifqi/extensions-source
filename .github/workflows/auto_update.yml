@@ -77,6 +77,7 @@ jobs:
             ".github/scripts/find-base-sha.py"
             ".github/scripts/auto-update-domains.py"
             ".github/scripts/dead-strikes.json"
+            ".github/scripts/extra-extensions.txt"
           )
 
           if [ "$MERGE_STATUS" -ne 0 ]; then
@@ -125,11 +126,13 @@ jobs:
             THRESHOLD=14
           fi
           python -u .github/scripts/auto-update-domains.py --delete-threshold "$THRESHOLD"
-          if [ -n "$(git status --porcelain src/id .github/scripts/dead-strikes.json)" ]; then
-            CHANGED_EXTS=$(git status --porcelain src/id | awk '{print $2}' | awk -F/ '{print $3}' | sort -u | paste -sd ', ' -)
-            git add -A src/id .github/scripts/dead-strikes.json
+          if [ -n "$(git status --porcelain src .github/scripts/dead-strikes.json .github/scripts/extra-extensions.txt)" ]; then
+            CHANGED_EXTS=$(git status --porcelain src | awk '{print $2}' | awk -F/ '{print $2":"$3}' | sort -u | paste -sd ', ' -)
+            git add -A src .github/scripts/dead-strikes.json .github/scripts/extra-extensions.txt
             if [ -n "$CHANGED_EXTS" ]; then
-              git commit -m "Auto-update/prune Indonesian extensions: ${CHANGED_EXTS}"
+              git commit -m "Auto-update/prune extensions: ${CHANGED_EXTS}"
+            elif ! git diff --cached --quiet -- .github/scripts/extra-extensions.txt; then
+              git commit -m "Auto-prune dead curated extensions"
             else
               git commit -m "Update dead-domain strike tracker"
             fi

@@ -8,6 +8,26 @@ import sys
 from pathlib import Path
 
 ALLOWED_LANGS = {"id"}
+EXTRA_EXTS_FILE = Path(".github/scripts/extra-extensions.txt")
+
+
+def load_extra_modules() -> set[tuple[str, str]]:
+    extras: set[tuple[str, str]] = set()
+    if EXTRA_EXTS_FILE.is_file():
+        for raw in EXTRA_EXTS_FILE.read_text("utf-8").splitlines():
+            line = raw.split("#", 1)[0].strip()
+            if ":" in line:
+                lang, ext = line.split(":", 1)
+                extras.add((lang.strip(), ext.strip()))
+    return extras
+
+
+EXTRA_MODULES = load_extra_modules()
+
+
+def is_allowed_module(lang: str, ext: str) -> bool:
+    return lang in ALLOWED_LANGS or (lang, ext) in EXTRA_MODULES
+
 
 EXTENSION_REGEX = re.compile(r"^src/(?P<lang>\w+)/(?P<extension>\w+)")
 MULTISRC_LIB_REGEX = re.compile(r"^lib-multisrc/(?P<multisrc>\w+)")
@@ -15,7 +35,7 @@ LIB_REGEX = re.compile(r"^lib/(?P<lib>\w+)")
 MODULE_REGEX = re.compile(r"^:src:(?P<lang>\w+):(?P<extension>\w+)$")
 PKG_NAME_REGEX = re.compile(r"""pkgName\s*=\s*["']([^"']+)["']""")
 CORE_FILES_REGEX = re.compile(
-    r"^(common/|compiler/|core/|gradle/|build\.gradle\.kts|gradle\.properties|settings\.gradle\.kts|\.github/scripts/(publish-repo\.py|index))"
+    r"^(common/|compiler/|core/|gradle/|build\.gradle\.kts|gradle\.properties|settings\.gradle\.kts|\.github/scripts/(publish-repo\.py|index|extra-extensions\.txt))"
 )
 
 def run_command(command: str) -> str:
@@ -139,9 +159,9 @@ def resolve_ext(multisrcs: set[str], libs: set[str]) -> set[tuple[str, str]]:
     extensions = set()
 
     for lang in Path("src").iterdir():
-        if lang.name not in ALLOWED_LANGS:
-            continue
         for extension in lang.iterdir():
+            if not is_allowed_module(lang.name, extension.name):
+                continue
             build_file = extension / "build.gradle.kts"
             if not build_file.is_file():
                 continue
@@ -175,7 +195,7 @@ def get_module_list(ref: str) -> tuple[list[str], list[str], list[str], bool]:
         elif match := EXTENSION_REGEX.search(file):
             lang = match.group("lang")
             extension = match.group("extension")
-            if lang not in ALLOWED_LANGS:
+            if not is_allowed_module(lang, extension):
                 continue
             if Path("src", lang, extension).is_dir():
                 modules.add(f':src:{lang}:{extension}')
@@ -226,9 +246,9 @@ def get_all_modules(ref: str) -> tuple[list[str], list[str]]:
     modules = []
     deleted = []
     for lang in Path("src").iterdir():
-        if lang.name not in ALLOWED_LANGS:
-            continue
         for extension in lang.iterdir():
+            if not is_allowed_module(lang.name, extension.name):
+                continue
             modules.append(f":src:{lang.name}:{extension.name}")
             deleted.append(resolve_module_suffix(ref, lang.name, extension.name))
     return modules, deleted

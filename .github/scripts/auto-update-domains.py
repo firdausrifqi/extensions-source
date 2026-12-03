@@ -28,7 +28,9 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
-SRC_ID_DIR = Path("src/id")
+SRC_DIR = Path("src")
+SRC_ID_DIR = SRC_DIR / "id"
+EXTRA_EXTS_FILE = Path(".github/scripts/extra-extensions.txt")
 STRIKES_FILE = Path(".github/scripts/dead-strikes.json")
 DEFAULT_DELETE_THRESHOLD = 14  # 14 consecutive 12-hour failures = 7 full days dead
 MAX_DEAD_FOR_STRIKES = 20  # Circuit breaker: skip strike/delete if runner network looks down
@@ -476,8 +478,33 @@ def save_strikes(strikes: dict[str, dict]) -> None:
     )
 
 
+def load_target_ext_dirs() -> list[tuple[str, Path]]:
+    targets: list[tuple[str, Path]] = []
+    if SRC_ID_DIR.is_dir():
+        for d in sorted(SRC_ID_DIR.iterdir()):
+            if d.is_dir() and (d / "build.gradle.kts").is_file():
+                targets.append((d.name, d))
+    if EXTRA_EXTS_FILE.is_file():
+        for raw in EXTRA_EXTS_FILE.read_text(encoding="utf-8").splitlines():
+            line = raw.split("#", 1)[0].strip()
+            if ":" in line:
+                lang, name = (p.strip() for p in line.split(":", 1))
+                d = SRC_DIR / lang / name
+                if d.is_dir() and (d / "build.gradle.kts").is_file():
+                    targets.append((f"{lang}:{name}", d))
+    return targets
+
+
+def remove_from_extra_extensions(key: str) -> None:
+    if not EXTRA_EXTS_FILE.is_file():
+        return
+    lines = EXTRA_EXTS_FILE.read_text(encoding="utf-8").splitlines()
+    kept = [ln for ln in lines if ln.split("#", 1)[0].strip() != key]
+    EXTRA_EXTS_FILE.write_text("\n".join(kept) + "\n", encoding="utf-8")
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Auto-check, update, and prune dead Indonesian extensions.")
+    parser = argparse.ArgumentParser(description="Auto-check, update, and prune dead extensions.")
     parser.add_argument("--dry-run", action="store_true", help="Check only; do not modify or delete files.")
     parser.add_argument(
         "--delete-threshold",
@@ -487,10 +514,18 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    ext_dirs = sorted(d for d in SRC_ID_DIR.iterdir() if d.is_dir() and (d / "build.gradle.kts").is_file())
-    existing_names = {d.name for d in ext_dirs}
+    targets = load_target_ext_dirs()
+    ext_dirs = [d for _, d in targets]
+    key_by_dir = {d: k for k, d in targets}
+    existing_keys = {k for k, _ in targets}
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
-        results = list(ex.map(check_extension, ext_dirs))
+        raw_results = list(ex.map(check_extension, ext_dirs))
+
+    results: list[dict] = []
+    for (_, d), r in zip(targets, raw_results):
+        r["key"] = key_by_dir[d]
+        r["path"] = d
+        results.append(r)
 
     updated: list[dict] = []
     dead: list[dict] = []
@@ -515,18 +550,19 @@ def main() -> None:
             warnings.append(r)
 
     # Track consecutive dead strikes & auto-delete persistently dead extensions
-    strikes = {k: v for k, v in load_strikes().items() if k in existing_names}
+    strikes = {k: v for k, v in load_strikes().items() if k in existing_keys}
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 
     if len(dead) <= MAX_DEAD_FOR_STRIKES:
         # Reset strikes for healthy or healed extensions
         for r in results:
             if r["status"] != "DEAD":
-                strikes.pop(r["dir"], None)
+                strikes.pop(r["key"], None)
 
         remaining_dead: list[dict] = []
         for r in dead:
-            entry = strikes.get(r["dir"], {"strikes": 0, "first_dead": today})
+            k = r["key"]
+            entry = strikes.get(k, {"strikes": 0, "first_dead": today})
             count = int(entry.get("strikes", 0)) + 1
             first_dead = entry.get("first_dead", today)
             r["strikes"] = count
@@ -534,11 +570,14 @@ def main() -> None:
 
             if args.delete_threshold > 0 and count >= args.delete_threshold:
                 if not args.dry_run:
-                    shutil.rmtree(SRC_ID_DIR / r["dir"])
-                strikes.pop(r["dir"], None)
+                    if ":" in k:
+                        remove_from_extra_extensions(k)
+                    else:
+                        shutil.rmtree(r["path"])
+                strikes.pop(k, None)
                 deleted.append(r)
             else:
-                strikes[r["dir"]] = {
+                strikes[k] = {
                     "name": r["name"],
                     "url": r["old_url"],
                     "strikes": count,
@@ -558,7 +597,7 @@ def main() -> None:
         )
 
     print(
-        f"Checked {len(ext_dirs)} Indonesian extensions: {ok_count} healthy, "
+        f"Checked {len(ext_dirs)} tracked extensions: {ok_count} healthy, "
         f"{len(updated)} updated, {len(deleted)} deleted, {len(dead)} dead, {len(warnings)} warnings"
     )
     for r in updated:

@@ -1,0 +1,37 @@
+# Curated extra extensions included alongside all src/id/* Indonesian sources.
+# Format: <lang>:<module_dir> (lines starting with # are comments)
+
+# Package A — Multi-language popular sources (many with Indonesian translations)
+all:mangadex
+all:webtoons
+all:mangaplus
+all:mangafire
+all:comicklive
+all:saymanhwa
+all:mangaball
+all:kagane
+
+# Package B — Top English manhwa & manga scanlators/aggregators
+en:asurascans
+en:flamecomics
+en:vortexscans
+en:manhuaplus
+en:mangabuddy
+en:mangakatana
+
+# Package C — Popular 18+ manhwa, adult magazines & doujin
+en:toonily
+en:hiperdex
+en:toongod
+en:webtoonxyz
+en:manhwa18
+all:manhwa18cc
+all:manhwa18net
+en:omegascans
+en:hentainexus
+en:hentairead
+all:hentai3
+all:hentaihand
+all:imhentai
+all:akuma
+all:nhentaixxx

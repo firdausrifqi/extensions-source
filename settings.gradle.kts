@@ -54,6 +54,18 @@ fun loadAllIndividualExtensions() {
     File(rootDir, "src/id").eachDir { subdir ->
         include("src:id:${subdir.name}")
     }
+    val extraFile = File(rootDir, ".github/scripts/extra-extensions.txt")
+    if (extraFile.isFile) {
+        extraFile.readLines()
+            .map { it.substringBefore("#").trim() }
+            .filter { it.contains(":") }
+            .forEach { entry ->
+                val (lang, name) = entry.split(":", limit = 2)
+                if (File(rootDir, "src/$lang/$name/build.gradle.kts").isFile) {
+                    include("src:$lang:$name")
+                }
+            }
+    }
 }
 fun loadIndividualExtension(lang: String, name: String) {
     include("src:$lang:$name")
