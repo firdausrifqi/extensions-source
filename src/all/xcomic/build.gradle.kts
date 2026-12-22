@@ -6,9 +6,8 @@ plugins {
 
 keiyoushi {
     name = "XCOMIC"
-    versionCode = 11
+    versionCode = 12
     contentWarning = ContentWarning.MIXED
-    libVersion = "1.6"
 
     listOf(
         "all", "en", "fr", "es", "es-419", "pt", "pt-BR", "ja", "ko", "zh", "zh-Hant", "ru", "id",
@@ -26,20 +25,15 @@ keiyoushi {
             baseUrl {
                 mirrors(
                     "https://xcomic.me",
-                    "https://xcomic.net",
                     "https://comik.to",
-                    "https://yona.to",
                 )
             }
         }
     }
 
     deeplink {
-        host("xcomic.me")
-        host("xcomic.net")
-        host("comik.to")
-        host("yona.to")
         path("/title/..*")
         path("/source/..*")
+        path("/comic/..*")
     }
 }

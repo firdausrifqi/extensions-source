@@ -6,9 +6,8 @@ plugins {
 
 keiyoushi {
     name = "Cubari"
-    versionCode = 3
+    versionCode = 4
     contentWarning = ContentWarning.SAFE
-    libVersion = "1.6"
 
     listOf("en", "all", "other").forEach {
         source {

@@ -6,13 +6,12 @@ plugins {
 
 keiyoushi {
     name = "DreamTeams Scans"
-    versionCode = 0
+    versionCode = 1
     contentWarning = ContentWarning.NSFW
-    libVersion = "1.6"
     theme = "loneseal"
 
     source {
         lang = "id"
-        baseUrl = "https://dreamteams.space"
+        baseUrl = "https://dreamteams.ink"
     }
 }

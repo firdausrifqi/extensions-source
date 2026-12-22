@@ -1,7 +1,7 @@
 package eu.kanade.tachiyomi.extension.all.mangasincensura
 
-import eu.kanade.tachiyomi.source.model.SChapter
-import eu.kanade.tachiyomi.source.model.SManga
+import keiyoushi.source.model.SChapter
+import keiyoushi.source.model.SManga
 import keiyoushi.utils.MarkdownDescription
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonPrimitive
@@ -31,31 +31,29 @@ class SeriesDto(
     fun toSManga(baseUrl: HttpUrl) = SManga.create().apply {
         url = "/manhwa_index?id=$id"
         title = this@SeriesDto.title
-        thumbnail_url = covers.firstOrNull()?.let { baseUrl.resolve(it)?.toString() }
-        genre = (listOfNotNull(category) + subtitle?.split("•").orEmpty())
+        thumbnailUrl = covers.firstOrNull()?.let { baseUrl.resolve(it)?.toString() }
+        genres = (listOfNotNull(category) + subtitle?.split("•").orEmpty())
             .map { it.trim() }
             .filter { it.isNotEmpty() }
             .distinct()
-            .joinToString()
-            .ifEmpty { null }
         description = MarkdownDescription.Builder()
-            .rating(rating)
+            .rating(this@SeriesDto.rating)
             .description(quote)
             .description(this@SeriesDto.description)
             .build()
-        status = if (isCompleted) SManga.COMPLETED else SManga.ONGOING
+        status = if (isCompleted) SManga.Status.COMPLETED else SManga.Status.ONGOING
     }
 
     // Chapters past the published limit are announced but not out yet
-    fun toChapters(label: String) = ((publishedLimit ?: totalChapters) downTo (if (hasChapterZero) 0 else 1)).map { number ->
+    fun toChapters(label: String) = ((publishedLimit ?: totalChapters) downTo (if (hasChapterZero) 0 else 1)).map { chapterNo ->
         SChapter.create().apply {
-            url = "/chapter?manhwa=$id&cap=$number"
-            name = if (isVip(number)) "🔒 $label $number" else "$label $number"
-            chapter_number = number.toFloat()
+            url = "/chapter?manhwa=$id&cap=$chapterNo"
+            name = if (isVip(chapterNo)) "🔒 $label $chapterNo" else "$label $chapterNo"
+            number = chapterNo.toDouble()
             // What reading needs, so that it doesn't load the catalogue again
             memo = buildJsonObject {
                 put(STORAGE, storageName)
-                put(VIP, isVip(number))
+                put(VIP, isVip(chapterNo))
             }
         }
     }

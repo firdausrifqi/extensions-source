@@ -5,17 +5,20 @@ plugins {
 }
 
 keiyoushi {
-    name = "RawNaver"
-    versionCode = 5
+    name = "KissRaw"
+    versionCode = 6
     contentWarning = ContentWarning.MIXED
-    libVersion = "1.6"
     pkgName = "ja.rawxz"
 
     source {
         lang = "ja"
         baseUrl {
-            custom("https://rawnaver.com")
+            custom("https://kissraw.com")
         }
         id = 7950551186567193810L
+    }
+
+    deeplink {
+        path("/manga/..*")
     }
 }

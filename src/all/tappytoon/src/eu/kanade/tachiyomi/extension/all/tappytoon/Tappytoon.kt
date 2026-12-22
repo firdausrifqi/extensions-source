@@ -7,36 +7,41 @@ import eu.kanade.tachiyomi.network.HttpException
 import eu.kanade.tachiyomi.source.ConfigurableSource
 import eu.kanade.tachiyomi.source.model.Filter
 import eu.kanade.tachiyomi.source.model.FilterList
-import eu.kanade.tachiyomi.source.model.MangasPage
-import eu.kanade.tachiyomi.source.model.Page
-import eu.kanade.tachiyomi.source.model.SChapter
-import eu.kanade.tachiyomi.source.model.SManga
 import keiyoushi.annotation.Source
 import keiyoushi.lib.i18n.Intl
 import keiyoushi.network.Fetch
 import keiyoushi.network.get
 import keiyoushi.source.KeiSource
-import keiyoushi.source.SMangaUpdate
+import keiyoushi.source.model.MangasPage
+import keiyoushi.source.model.Page
+import keiyoushi.source.model.SChapter
+import keiyoushi.source.model.SManga
+import keiyoushi.source.model.SMangaUpdate
 import keiyoushi.utils.asJsoup
 import keiyoushi.utils.extractNextJs
 import keiyoushi.utils.firstInstanceOrNull
 import keiyoushi.utils.getPreferencesLazy
 import keiyoushi.utils.parseAs
 import keiyoushi.utils.tryParse
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.json.JsonElement
 import okhttp3.Headers
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.Interceptor
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
+import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.asResponseBody
 import java.io.IOException
 import java.time.LocalDate
 import java.time.format.TextStyle
 import java.util.Locale
+import kotlin.time.Clock
+import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Instant
 
 @Source
@@ -69,7 +74,7 @@ abstract class Tappytoon :
         }
         res.close()
         throw HttpException(res.code)
-    }
+    }.addInterceptor(::resignExpiredPage)
 
     private var apiHeaders: Headers? = null
 
@@ -81,7 +86,7 @@ abstract class Tappytoon :
         apiHeaders?.takeIf { tokenState() == apiHeadersTokenState }?.let { return it }
 
         val axiosHeaders = client.get("$baseUrl/comics/discover", Fetch.DOCUMENT).asJsoup().extractNextJs<AxiosHeaders>()!!
-        headers.newBuilder()
+        headersBuilder()
             .set("Authorization", axiosHeaders.authorization)
             .set("X-Device-Uuid", axiosHeaders.deviceUuid)
             .build()
@@ -105,7 +110,7 @@ abstract class Tappytoon :
 
     private var nextUrl: String? = null
 
-    override suspend fun getPopularManga(page: Int): MangasPage {
+    override suspend fun getPopularMangaList(page: Int): MangasPage {
         val url = apiUrl.newBuilder()
             .addEncodedPathSegment("comics")
             .addEncodedQueryParameter("sort_by", "trending")
@@ -117,7 +122,7 @@ abstract class Tappytoon :
         return parseComics(apiGet(url))
     }
 
-    override suspend fun getLatestUpdates(page: Int): MangasPage {
+    override suspend fun getLatestMangaList(page: Int): MangasPage {
         val url = apiUrl.newBuilder()
             .addEncodedPathSegment("comics")
             .addEncodedQueryParameter("day_of_week", day)
@@ -147,14 +152,15 @@ abstract class Tappytoon :
         return parseComics(response, link != null)
     }
 
+    // "original" covers are PNGs of about 4 MB, too heavy for lists of up to 200 series
     private fun parseComics(response: Response, hasNext: Boolean = false) = MangasPage(
-        response.parseAs<List<Comic>>().accessible.map { it.toSManga(intl["mature_login_note"]) },
+        response.parseAs<List<Comic>>().accessible.map { it.toSManga(intl["mature_login_note"], coverSize = "large") },
         hasNext,
     )
 
     override fun getMangaUrl(manga: SManga) = "$baseUrl/comics/${manga.slug}"
 
-    override suspend fun fetchMangaUpdate(
+    override suspend fun getMangaUpdate(
         manga: SManga,
         chapters: List<SChapter>,
         fetchDetails: Boolean,
@@ -167,7 +173,7 @@ abstract class Tappytoon :
             .build()
         val comic = apiGet(comicUrl).parseAs<Comic>()
 
-        return SMangaUpdate(comic.toSManga(intl["mature_login_note"])) {
+        return SMangaUpdate(comic.toSManga(intl["mature_login_note"], coverSize = "original")) {
             if (fetchChapters) chapterList(comicUrl, comic.ageRating.canUserRead) else chapters
         }
     }
@@ -182,8 +188,8 @@ abstract class Tappytoon :
         val comic = client.get(bookUrl, Fetch.DOCUMENT).asJsoup().extractNextJs<BookState>()!!
             .entities.comics.values.firstOrNull { it.slug == slug } ?: return null
 
-        val manga = SManga.create().apply { this.url = comic.toString() }
-        return getMangaUpdate(manga, emptyList(), fetchDetails = true, fetchChapters = false).manga
+        val manga = SManga(url = comic.toString(), title = comic.title)
+        return getMangaUpdate(manga, emptyList(), fetchDetails = true, fetchChapters = false).manga()
     }
 
     private suspend fun chapterList(comicUrl: HttpUrl, canUserRead: Boolean): List<SChapter> {
@@ -195,42 +201,80 @@ abstract class Tappytoon :
             .build()
 
         return apiGet(url).parseAs<List<Chapter>>().accessible.filter { showLocked || !it.isLocked }.map {
-            SChapter.create().apply {
-                name = if (!canUserRead || it.isLocked) "$it \uD83D\uDD12" else it.toString()
-                this.url = it.id.toString()
-                chapter_number = it.order + 1f
-                date_upload = Instant.tryParse(it.willAccessibleAt)
-            }
+            SChapter(
+                url = it.id.toString(),
+                name = if (!canUserRead || it.isLocked) "$it \uD83D\uDD12" else it.toString(),
+                chapterNumber = it.order + 1f,
+                dateUpload = Instant.tryParse(it.willAccessibleAt),
+            )
         }.asReversed()
     }
 
     override fun getChapterUrl(chapter: SChapter) = "$baseUrl/chapters/${chapter.url}"
 
     override suspend fun getPageList(chapter: SChapter): List<Page> {
-        val media = if (preferences.getBoolean(PREF_HD_MODE, false)) {
+        val variant = if (preferences.getBoolean(PREF_HD_MODE, false)) "super_high" else "high"
+        val (media, servedVariant) = try {
+            contents(chapter.url, variant) to variant
+        } catch (e: IOException) {
             // Only comics marked for HD have super_high images (others answer 404), and the API can refuse it, so fall back.
-            try {
-                contents(chapter, "super_high")
-            } catch (_: IOException) {
-                contents(chapter, "high")
-            }
-        } else {
-            contents(chapter, "high")
+            if (variant == "high") throw e
+            contents(chapter.url, "high") to "high"
         }
         return media.mapIndexed { idx, img ->
-            Page(idx, imageUrl = img.toString())
+            Page(idx, imageUrl = "$img#${chapter.url},$servedVariant,$idx")
         }
     }
 
-    private suspend fun contents(chapter: SChapter, variant: String): Media {
+    private suspend fun contents(chapterId: String, variant: String): Media {
         val url = apiUrl.newBuilder()
             .addEncodedPathSegments("content-delivery/contents")
-            .addEncodedQueryParameter("chapterId", chapter.url)
+            .addEncodedQueryParameter("chapterId", chapterId)
             .addEncodedQueryParameter("variant", variant)
             .addEncodedQueryParameter("locale", lang)
             .build()
         return apiGet(url).parseAs<Media>()
     }
+
+    // Page links expire two minutes after signing; the fragment is "<chapter id>,<variant>,<page index>"
+    private fun resignExpiredPage(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val fragment = request.url.fragment ?: return chain.proceed(request)
+        val chapter = fragment.substringBeforeLast(',')
+        val index = fragment.substringAfterLast(',').toInt()
+        recentlyResigned(chapter)?.let { return chain.proceed(request.withPage(it, index)) }
+
+        val response = chain.proceed(request)
+        if (response.code != 403) return response
+        response.close()
+
+        val media = try {
+            resign(chapter)
+        } catch (e: Exception) {
+            throw e as? IOException ?: IOException(e.message, e)
+        }
+        return chain.proceed(request.withPage(media, index))
+    }
+
+    private fun Request.withPage(media: Media, index: Int): Request {
+        val url = media.getOrNull(index) ?: throw IOException(intl["page_not_found"])
+        return newBuilder().url(url.toString()).build()
+    }
+
+    @Volatile
+    private var resigned: ResignedPages? = null
+
+    private fun recentlyResigned(chapter: String) = resigned?.takeIf { it.chapter == chapter && Clock.System.now() - it.fetchedAt < 1.minutes }?.media
+
+    @Synchronized
+    private fun resign(chapter: String): Media {
+        recentlyResigned(chapter)?.let { return it }
+        val fetchedAt = Clock.System.now()
+        val (chapterId, variant) = chapter.split(',')
+        return runBlocking { contents(chapterId, variant) }.also { resigned = ResignedPages(chapter, fetchedAt, it) }
+    }
+
+    private class ResignedPages(val chapter: String, val fetchedAt: Instant, val media: Media)
 
     override fun setupPreferenceScreen(screen: PreferenceScreen) {
         SwitchPreferenceCompat(screen.context).apply {
@@ -249,7 +293,7 @@ abstract class Tappytoon :
     }
 
     override fun getFilterList(data: JsonElement?) = FilterList(
-        Filter.Header("NOTE: can't be used with text search!"),
+        Filter.Header(intl["filter_text_search_note"]),
         Genre(genres.keys.toTypedArray()),
     )
 

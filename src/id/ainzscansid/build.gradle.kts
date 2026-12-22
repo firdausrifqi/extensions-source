@@ -5,14 +5,16 @@ plugins {
 }
 
 keiyoushi {
-    name = "Ainz Scans ID"
+    name = "Ainz Scans"
     versionCode = 1
     contentWarning = ContentWarning.SAFE
-    libVersion = "1.6"
     theme = "loneseal"
 
     source {
         lang = "id"
-        baseUrl = "https://v3.ainzscans01.com"
+        id = 6828652413569586396
+        baseUrl {
+            custom("https://v1.ainzscans.uk")
+        }
     }
 }

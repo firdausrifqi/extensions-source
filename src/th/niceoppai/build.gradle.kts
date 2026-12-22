@@ -6,9 +6,8 @@ plugins {
 
 keiyoushi {
     name = "Niceoppai"
-    versionCode = 32
+    versionCode = 33
     contentWarning = ContentWarning.MIXED
-    libVersion = "1.6"
 
     source {
         lang = "th"

@@ -50,7 +50,7 @@ jobs:
           git config user.name "github-actions[bot]"
 
       - name: Sync upstream keiyoushi/extensions-source
-        if: ${{ inputs.sync_upstream != false }}
+        if: ${{ github.event_name == 'schedule' || inputs.sync_upstream == true }}
         run: |
           git remote add upstream https://github.com/keiyoushi/extensions-source.git || git remote set-url upstream https://github.com/keiyoushi/extensions-source.git
           git fetch upstream main
@@ -95,23 +95,23 @@ jobs:
               done
               if [ "$IS_FORK" = true ]; then
                 git checkout --ours -- "$f"
-              else
+                git add -- "$f"
+              elif git cat-file -e "upstream/main:$f" 2>/dev/null; then
                 git checkout --theirs -- "$f"
+                git add -- "$f"
+              else
+                git rm -f --ignore-unmatch -- "$f"
               fi
-              git add -- "$f"
             done
           fi
 
-          # Always ensure fork config and workflow files stay intact (GITHUB_TOKEN cannot push .github/workflows edits)
+          # Always keep .github/workflows intact (GITHUB_TOKEN cannot push .github/workflows edits)
           git rm -rf --ignore-unmatch .github/workflows
           git checkout HEAD -- .github/workflows
           git add .github/workflows
-          for ff in "${FORK_FILES[@]}"; do
-            if git cat-file -e "HEAD:$ff" 2>/dev/null; then
-              git checkout HEAD -- "$ff"
-              git add -- "$ff"
-            fi
-          done
+          # Always keep our README.md intact
+          git checkout HEAD -- README.md
+          git add README.md
 
           if ! git diff --cached --quiet; then
             git commit -m "Sync upstream keiyoushi/extensions-source"
@@ -120,7 +120,7 @@ jobs:
           fi
 
       - name: Auto-check, heal, and prune dead Indonesian domains
-        if: ${{ inputs.check_domains != false }}
+        if: ${{ github.event_name == 'schedule' || inputs.check_domains == true }}
         run: |
           THRESHOLD="${{ inputs.delete_threshold }}"
           if [ -z "$THRESHOLD" ]; then

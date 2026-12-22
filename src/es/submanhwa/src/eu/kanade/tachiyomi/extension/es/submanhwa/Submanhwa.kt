@@ -1,15 +1,17 @@
 package eu.kanade.tachiyomi.extension.es.submanhwa
 
 import eu.kanade.tachiyomi.source.model.FilterList
-import eu.kanade.tachiyomi.source.model.MangasPage
-import eu.kanade.tachiyomi.source.model.Page
-import eu.kanade.tachiyomi.source.model.SChapter
-import eu.kanade.tachiyomi.source.model.SManga
 import keiyoushi.annotation.Source
 import keiyoushi.network.Fetch
 import keiyoushi.network.get
 import keiyoushi.source.KeiSource
-import keiyoushi.source.SMangaUpdate
+import keiyoushi.source.model.MangasPage
+import keiyoushi.source.model.Page
+import keiyoushi.source.model.SChapter
+import keiyoushi.source.model.SManga
+import keiyoushi.source.model.SMangaUpdate
+import keiyoushi.source.model.getUrlWithoutDomain
+import keiyoushi.utils.MarkdownDescription
 import keiyoushi.utils.asJsoup
 import keiyoushi.utils.parseAs
 import keiyoushi.utils.toJsonElement
@@ -33,7 +35,7 @@ abstract class Submanhwa : KeiSource() {
     override fun Headers.Builder.configureHeaders(): Headers.Builder = add("Accept-Language", "es-PE,es;q=0.9,en-US;q=0.8,en;q=0.7")
 
     // /biblioteca?sort=popular has the same order but is behind a Cloudflare challenge
-    override suspend fun getPopularManga(page: Int): MangasPage {
+    override suspend fun getPopularMangaList(page: Int): MangasPage {
         val url = baseUrl.toHttpUrl().newBuilder().apply {
             addPathSegment("filterList")
             addQueryParameter("page", page.toString())
@@ -43,38 +45,35 @@ abstract class Submanhwa : KeiSource() {
         val document = client.get(url, Fetch.DOCUMENT).asJsoup()
 
         val mangas = document.select(".series-card").map { element ->
-            SManga.create().apply {
-                title = element.selectFirst(".series-title")!!.text()
-                setUrlWithoutDomain(element.selectFirst("a")!!.absUrl("href"))
-                thumbnail_url = element.selectFirst("img")!!.absUrl("src")
-            }
+            SManga(
+                url = getUrlWithoutDomain(element.selectFirst("a")!!.absUrl("href")),
+                title = element.selectFirst(".series-title")!!.text(),
+                thumbnailUrl = element.selectFirst("img")?.absUrl("src"),
+            )
         }
         val hasNextPage = document.selectFirst("li a[rel=next]") != null
 
         return MangasPage(mangas, hasNextPage)
     }
 
-    override suspend fun getLatestUpdates(page: Int): MangasPage {
+    override suspend fun getLatestMangaList(page: Int): MangasPage {
         val document = client.get(baseUrl, Fetch.DOCUMENT).asJsoup()
 
-        val mangas = document.select("article.up-card").map { element ->
-            SManga.create().apply {
-                title = element.selectFirst("a.up-title")!!.text()
-                setUrlWithoutDomain(element.selectFirst("a")!!.absUrl("href"))
-                thumbnail_url = element.selectFirst("img")!!.absUrl("src")
-            }
+        val mangas = document.select("a.up-card").mapNotNull { element ->
+            val href = element.absUrl("href").takeIf(String::isNotBlank) ?: return@mapNotNull null
+            SManga(
+                url = getUrlWithoutDomain(href),
+                title = element.selectFirst("div.up-title")!!.text(),
+                thumbnailUrl = element.selectFirst("img")?.imgAttr(),
+            )
         }
         return MangasPage(mangas, false)
     }
 
     override suspend fun getMangaByUrl(url: HttpUrl): SManga? {
         if (url.pathSegments.count(String::isNotBlank) < 2) return null
-        return fetchMangaUpdate(
-            SManga.create().apply { this.url = url.encodedPath },
-            emptyList(),
-            true,
-            false,
-        ).manga()
+        val document = client.get(url, Fetch.DOCUMENT).asJsoup()
+        return parseDetails(document, url.encodedPath).apply { initialized = true }
     }
 
     override suspend fun getSearchMangaList(
@@ -93,11 +92,11 @@ abstract class Submanhwa : KeiSource() {
         val document = client.get(url, Fetch.DOCUMENT).asJsoup()
 
         val mangas = document.select("a.lib-card").map { element ->
-            SManga.create().apply {
-                title = element.selectFirst(".lib-title")!!.text()
-                setUrlWithoutDomain(element.absUrl("href"))
-                thumbnail_url = element.selectFirst("img")?.absUrl("src")
-            }
+            SManga(
+                url = getUrlWithoutDomain(element.absUrl("href")),
+                title = element.selectFirst(".lib-title")!!.text(),
+                thumbnailUrl = element.selectFirst("img")?.absUrl("src"),
+            )
         }
         val hasNextPage = document.selectFirst(".lib-pages a[aria-label=Siguiente]") != null
 
@@ -106,7 +105,7 @@ abstract class Submanhwa : KeiSource() {
 
     override val supportRelatedMangasBySearch = true
 
-    override suspend fun fetchMangaUpdate(
+    override suspend fun getMangaUpdate(
         manga: SManga,
         chapters: List<SChapter>,
         fetchDetails: Boolean,
@@ -114,36 +113,47 @@ abstract class Submanhwa : KeiSource() {
     ): SMangaUpdate {
         val document = client.get(getMangaUrl(manga), Fetch.DOCUMENT).asJsoup()
 
-        val details = SManga.create().apply {
-            url = manga.url
-            title = document.selectFirst(".sr-info > h1")!!.text()
-            thumbnail_url = document.selectFirst("img.sr-cover")?.absUrl("src")
-            val info = document.selectFirst(".sr-info")
-            val meta = info?.selectFirst(".sr-meta")
+        return SMangaUpdate(
+            manga = { if (fetchDetails) parseDetails(document, manga.url) else manga },
+            chapters = { if (fetchChapters) getChapterList(document) else chapters },
+        )
+    }
 
-            description = buildString {
-                append(info?.select(".sr-stats .sr-stat")?.joinToString(" | ") { it.text() })
-                append("\n\n${document.selectFirst(".sr-summary > p")?.text()}")
+    private fun parseDetails(document: Document, url: String): SManga {
+        val info = document.selectFirst(".sr-info")
+        val meta = info?.selectFirst(".sr-meta")
 
-                info?.selectFirst(".sr-alt")?.text()?.split(ALT_DELIMITER)?.let {
-                    append("\n\nNombres alternativos:\n")
-                    it.forEach { name -> append("- ${name.trim()}\n") }
-                }
-            }
+        val stats = info?.select(".sr-stats .sr-stat")?.map { it.text() }.orEmpty()
+        val altNames = info?.selectFirst(".sr-alt")?.text()?.split(ALT_DELIMITER).orEmpty()
 
+        return SManga(
+            url = url,
+            title = document.selectFirst(".sr-info > h1")!!.text(),
+            thumbnailUrl = document.selectFirst("img.sr-cover")?.absUrl("src"),
+            description = MarkdownDescription.Builder()
+                .info(*stats.toTypedArray())
+                .description(document.selectFirst(".sr-summary > p")?.text())
+                .altTitles(altNames, "Nombres alternativos")
+                .build(),
             status = when {
-                info?.selectFirst(".ongoing") != null -> SManga.ONGOING
-                info?.selectFirst(".ended") != null -> SManga.COMPLETED
-                else -> SManga.UNKNOWN
-            }
+                info?.selectFirst(".ongoing") != null -> SManga.Status.ONGOING
+                info?.selectFirst(".ended") != null -> SManga.Status.COMPLETED
+                else -> SManga.Status.UNKNOWN
+            },
+            author = meta?.select("dt:contains(Autor(es)) + dd a")?.joinToString { it.text() },
+            artist = meta?.select("dt:contains(Artist(s)) + dd a")?.joinToString { it.text() },
+            genres = info?.select(".sr-badge.type, .sr-cat, .sr-tag")?.map { it.text() }.orEmpty(),
+            contentRating = info?.selectFirst(".sr-badge.type")?.text()?.let {
+                when {
+                    "🔞" in it -> SManga.ContentRating.Adults
+                    "+15" in it -> SManga.ContentRating.Teen
+                    else -> null
+                }
+            },
+        )
+    }
 
-            author = meta?.select("dt:contains(Autor(es)) + dd a")?.joinToString { it.text() }
-            artist = meta?.select("dt:contains(Artist(s)) + dd a")?.joinToString { it.text() }
-            genre = info?.select(".sr-badge.type, .sr-cat, .sr-tag")?.joinToString { it.text() }
-        }
-
-        if (!fetchChapters) return SMangaUpdate(details, chapters)
-
+    private suspend fun getChapterList(document: Document): List<SChapter> {
         val mangaId = document.selectFirst("#item-rating")?.attr("data-item")
             ?: throw Exception("No se pudo encontrar el ID del manga")
 
@@ -158,17 +168,17 @@ abstract class Submanhwa : KeiSource() {
             page++
         } while (chapterListDto.hasNext)
 
-        return SMangaUpdate(details, chapterList)
+        return chapterList
     }
 
     private fun parseChapterList(html: Document): List<SChapter> = html.select("[id^=chapter-card]").map { element ->
-        SChapter.create().apply {
-            val a = element.selectFirst("a.lc-t")!!
-            name = a.text()
-            setUrlWithoutDomain(a.absUrl("href"))
-            val date = element.selectFirst(".lc-d")?.ownText()
-            date_upload = dateFormat.tryParseDate(date?.removePrefix("🕒 "))
-        }
+        val a = element.selectFirst("a.lc-t")!!
+        val date = element.selectFirst(".lc-d")?.ownText()
+        SChapter(
+            url = getUrlWithoutDomain(a.absUrl("href")),
+            name = a.text(),
+            dateUpload = dateFormat.tryParseDate(date?.removePrefix("🕒 ")),
+        )
     }
 
     override suspend fun getPageList(chapter: SChapter): List<Page> {
@@ -211,6 +221,7 @@ abstract class Submanhwa : KeiSource() {
         val html: String,
         @SerialName("mas") val hasNext: Boolean,
     )
+
     companion object {
         private val ALT_DELIMITER = Regex("""[|/•,;]""")
         private const val CHAPTERS_PER_PAGE = 50

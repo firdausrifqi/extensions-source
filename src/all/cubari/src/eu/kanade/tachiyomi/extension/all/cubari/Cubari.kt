@@ -4,15 +4,15 @@ import android.os.Build
 import android.util.Base64
 import eu.kanade.tachiyomi.AppInfo
 import eu.kanade.tachiyomi.source.model.FilterList
-import eu.kanade.tachiyomi.source.model.MangasPage
-import eu.kanade.tachiyomi.source.model.Page
-import eu.kanade.tachiyomi.source.model.SChapter
-import eu.kanade.tachiyomi.source.model.SManga
 import keiyoushi.annotation.Source
 import keiyoushi.network.Fetch
 import keiyoushi.network.get
 import keiyoushi.source.KeiSource
-import keiyoushi.source.SMangaUpdate
+import keiyoushi.source.model.MangasPage
+import keiyoushi.source.model.Page
+import keiyoushi.source.model.SChapter
+import keiyoushi.source.model.SManga
+import keiyoushi.source.model.SMangaUpdate
 import keiyoushi.utils.array
 import keiyoushi.utils.parseAs
 import keiyoushi.utils.runWebView
@@ -46,9 +46,9 @@ abstract class Cubari : KeiSource() {
         loadUrl("$baseUrl/")
     }.parseAs()
 
-    override suspend fun getLatestUpdates(page: Int): MangasPage = parseMangaList(fetchHistory(), SortType.UNPINNED)
+    override suspend fun getLatestMangaList(page: Int): MangasPage = parseMangaList(fetchHistory(), SortType.UNPINNED)
 
-    override suspend fun getPopularManga(page: Int): MangasPage = parseMangaList(fetchHistory(), SortType.PINNED)
+    override suspend fun getPopularMangaList(page: Int): MangasPage = parseMangaList(fetchHistory(), SortType.PINNED)
 
     private fun seriesApiUrl(url: String): String {
         val urlComponents = url.split("/")
@@ -58,7 +58,7 @@ abstract class Cubari : KeiSource() {
         return "$baseUrl/read/api/$source/series/$slug/"
     }
 
-    override suspend fun fetchMangaUpdate(
+    override suspend fun getMangaUpdate(
         manga: SManga,
         chapters: List<SChapter>,
         fetchDetails: Boolean,
@@ -175,7 +175,7 @@ abstract class Cubari : KeiSource() {
         val chapterList = series.chapters.entries.flatMap { chapterEntry ->
             val chapterNum = chapterEntry.key
             val chapterObj = chapterEntry.value
-            val volume = chapterObj.volume.content.let {
+            val volumeText = chapterObj.volume.content.let {
                 if (volumeNotSpecifiedTerms.contains(it)) null else it
             }
             val title = chapterObj.title.orEmpty()
@@ -185,17 +185,17 @@ abstract class Cubari : KeiSource() {
                 val releaseDate = chapterObj.releaseDate?.get(groupNum)
 
                 SChapter.create().apply {
-                    scanlator = series.groups[groupNum]?.ifEmpty { null }
-                    chapter_number = chapterNum.toFloatOrNull() ?: -1f
+                    scanlators = listOfNotNull(series.groups[groupNum]?.ifEmpty { null })
+                    chapterNumber = chapterNum.toFloatOrNull() ?: -1f
 
-                    date_upload = if (releaseDate != null) {
+                    dateUpload = if (releaseDate != null) {
                         releaseDate.double.toLong() * 1000
                     } else {
                         0L
                     }
 
                     name = buildString {
-                        if (!volume.isNullOrBlank()) append("Vol.$volume ")
+                        if (!volumeText.isNullOrBlank()) append("Vol.$volumeText ")
                         append("Ch.$chapterNum")
                         if (title.isNotBlank()) append(" - $title")
                     }
@@ -209,7 +209,7 @@ abstract class Cubari : KeiSource() {
             }
         }
 
-        return chapterList.sortedByDescending { it.chapter_number }
+        return chapterList.sortedByDescending { it.chapterNumber }
     }
 
     private fun parseMangaList(payload: List<HistoryEntryDto>, sortType: SortType): MangasPage {

@@ -10,10 +10,14 @@ import keiyoushi.lint.HTTP_SOURCE
 import keiyoushi.lint.issue
 import keiyoushi.lint.loc
 import org.jetbrains.kotlin.psi.KtNamedFunction
+import org.jetbrains.uast.UBlockExpression
 import org.jetbrains.uast.UCallExpression
 import org.jetbrains.uast.UElement
+import org.jetbrains.uast.UIfExpression
+import org.jetbrains.uast.ULabeledExpression
 import org.jetbrains.uast.ULambdaExpression
 import org.jetbrains.uast.UMethod
+import org.jetbrains.uast.UParenthesizedExpression
 import org.jetbrains.uast.UReferenceExpression
 import org.jetbrains.uast.getContainingUClass
 import org.jetbrains.uast.getParentOfType
@@ -36,7 +40,7 @@ class FlowDetector :
             val anchor = context.getNameLocation(node)
 
             when (node.name) {
-                "getMangaByUrl" -> if (DETAILS_CALL.containsMatchIn(body) && "initialized" !in body && !node.callsInitializingParser()) {
+                "getMangaByUrl" -> if (DETAILS_CALL.containsMatchIn(body) && !INITIALIZED_SET.containsMatchIn(body) && !node.callsInitializingParser()) {
                     context.report(
                         INITIALIZED,
                         node,
@@ -80,25 +84,94 @@ class FlowDetector :
                         "Return `emptyList()` for a chapter without pages; the app shows a localized error",
                     )
                 }
+
+                "getMangaUpdate" -> node.eagerFlagRequests().forEach { (branch, lambda) ->
+                    context.report(
+                        EAGER_UPDATE_REQUEST,
+                        branch,
+                        context.getLocation(branch.condition),
+                        "Move this request into the `$lambda` lambda of `SMangaUpdate`, which runs concurrently with the other one",
+                    )
+                }
             }
         }
     }
 
-    /** A details parser called here that sets `initialized` itself. */
-    private fun UMethod.callsInitializingParser(): Boolean {
-        var found = false
+    /** `if (fetchChapters)`/`if (fetchDetails)` branches that send a request outside the `SMangaUpdate` lambdas. */
+    private fun UMethod.eagerFlagRequests(): List<Pair<UIfExpression, String>> {
+        val found = mutableListOf<Pair<UIfExpression, String>>()
         accept(
             object : AbstractUastVisitor() {
-                override fun visitCallExpression(node: UCallExpression): Boolean {
-                    val name = node.methodName.orEmpty()
-                    // Only source methods: a compiled one (a theme from another module) would need decompiling, which crashes lint
-                    val method = node.resolve()?.takeIf { it !is PsiCompiledElement }
-                    if (DETAILS_NAME.containsMatchIn(name) && method?.navigationElement?.text?.contains("initialized") == true) found = true
-                    return super.visitCallExpression(node)
+                // The lambdas passed to `SMangaUpdate` are where the requests belong
+                override fun visitLambdaExpression(node: ULambdaExpression): Boolean = node.isMangaUpdateArgument()
+
+                override fun visitIfExpression(node: UIfExpression): Boolean {
+                    // A statement can return its own SMangaUpdate; only an `if` whose value is used becomes a lambda
+                    if (node.uastParent is UBlockExpression) return false
+                    val condition = node.condition.sourcePsi?.text?.replace(WHITESPACE, "") ?: return false
+                    val lambda = UPDATE_FLAGS[condition.removePrefix("!")] ?: return false
+                    val branch = if (condition.startsWith("!")) node.elseExpression else node.thenExpression
+                    if (branch?.sendsRequest(REQUEST_DEPTH) == true) found += node to lambda
+                    return false
                 }
             },
         )
         return found
+    }
+
+    private fun ULambdaExpression.isMangaUpdateArgument(): Boolean {
+        var parent = uastParent
+        while (parent is ULabeledExpression || parent is UParenthesizedExpression) parent = parent.uastParent
+        val constructor = (parent as? UCallExpression)?.resolve()?.takeIf { it.isConstructor } ?: return false
+        return constructor.containingClass?.qualifiedName == MANGA_UPDATE
+    }
+
+    /** A call on an `OkHttpClient` here, or in a function of the source called from here, [depth] calls deep. */
+    private fun UElement.sendsRequest(depth: Int): Boolean {
+        var found = false
+        accept(
+            object : AbstractUastVisitor() {
+                override fun visitCallExpression(node: UCallExpression): Boolean {
+                    if (found) return true
+                    if (node.receiverType?.canonicalText == OKHTTP_CLIENT && node.methodName != "newBuilder") {
+                        found = true
+                    } else if (depth > 0) {
+                        val method = node.resolve()?.takeIf { it !is PsiCompiledElement }?.toUElementOfType<UMethod>()
+                        if (method?.sendsRequest(depth - 1) == true) found = true
+                    }
+                    return found || super.visitCallExpression(node)
+                }
+            },
+        )
+        return found
+    }
+
+    /** A details parser called here that sets `initialized` itself, or in an `SManga` builder it calls. */
+    private fun UMethod.callsInitializingParser(): Boolean = sourceCalls().any { call ->
+        DETAILS_NAME.containsMatchIn(call.name) && call.setsInitialized(PARSER_DEPTH, mutableMapOf())
+    }
+
+    private fun PsiMethod.setsInitialized(depth: Int, seen: MutableMap<PsiMethod, Int>): Boolean {
+        if ((seen[this] ?: -1) >= depth) return false
+        seen[this] = depth
+        if (navigationElement.text?.let(INITIALIZED_SET::containsMatchIn) == true) return true
+        if (depth == 0) return false
+        val method = toUElementOfType<UMethod>() ?: return false
+        return method.sourceCalls { it.getExpressionType()?.canonicalText == SMANGA }.any { it.setsInitialized(depth - 1, seen) }
+    }
+
+    /** Functions called here that have source: a compiled one (a theme from another module) would need decompiling, which crashes lint. */
+    private fun UMethod.sourceCalls(keep: (UCallExpression) -> Boolean = { true }): List<PsiMethod> {
+        val calls = mutableListOf<PsiMethod>()
+        accept(
+            object : AbstractUastVisitor() {
+                override fun visitCallExpression(node: UCallExpression): Boolean {
+                    if (keep(node)) node.resolve()?.takeIf { it !is PsiCompiledElement }?.let(calls::add)
+                    return super.visitCallExpression(node)
+                }
+            },
+        )
+        return calls
     }
 
     override fun getApplicableMethodNames(): List<String> = listOf("get", "post", "subList", "shuffled", "shuffle", "nextInt", "random")
@@ -188,12 +261,22 @@ class FlowDetector :
     }
 
     companion object {
-        private val LISTINGS = setOf("getPopularManga", "getLatestUpdates", "getSearchMangaList")
+        private val LISTINGS = setOf("getPopularMangaList", "getLatestMangaList", "getSearchMangaList")
         private val ITERATORS = setOf("map", "mapNotNull", "mapIndexed", "forEach", "forEachIndexed", "flatMap", "associate", "associateWith")
         private val DETAILS_NAME = Regex("""(?i)details""")
+        private const val PARSER_DEPTH = 2
+        private const val SMANGA = "keiyoushi.source.model.SManga"
+        private val INITIALIZED_SET = Regex("""\binitialized\s*=(?!=)""")
         private val DETAILS_CALL = Regex("""(?i)details\w*\(""")
         private val SINGLE_ITEM_PAGE = Regex("""MangasPage\(\s*(mangas\s*=\s*)?listOf(NotNull)?\(|\bmangas\s*=\s*listOf(NotNull)?\(""")
         private val EMPTY_THROW = Regex("""isEmpty\(\)\)?\s*\{?\s*throw\b|\?:\s*throw\s+\w*Exception\("[^"]*(?i:no pages|not found|pages not)""")
+        private val WHITESPACE = Regex("""\s+""")
+        private const val MANGA_UPDATE = "keiyoushi.source.model.SMangaUpdate"
+        private const val OKHTTP_CLIENT = "okhttp3.OkHttpClient"
+        private const val REQUEST_DEPTH = 2
+
+        // Each flag and the `SMangaUpdate` lambda its work belongs in
+        private val UPDATE_FLAGS = mapOf("fetchChapters" to "chapters", "fetchDetails" to "manga")
 
         val INITIALIZED = issue<FlowDetector>(
             "KeiUrlLookupNotInitialized",
@@ -230,7 +313,7 @@ class FlowDetector :
             "Request per entry in a listing",
             """
             Popular, latest and search pages should cost one request. Don't fetch covers, page counts or details for \
-            each entry; `fetchMangaUpdate` fills them when the entry is opened.
+            each entry; `getMangaUpdate` fills them when the entry is opened.
             """,
         )
 
@@ -252,9 +335,20 @@ class FlowDetector :
             "`client.get`/`post` use the source's `headers` when none are passed.",
         )
 
+        val EAGER_UPDATE_REQUEST = issue<FlowDetector>(
+            "KeiEagerMangaUpdateRequest",
+            "Request made before `SMangaUpdate` is built",
+            """
+            When details and chapters need separate requests, make them in the lambdas passed to `SMangaUpdate`: \
+            `SMangaUpdate(manga = { if (fetchDetails) ... else manga }, chapters = { if (fetchChapters) ... else chapters })`. \
+            `KeiSource` and apps with tachiyomix 1.7 run both concurrently, so `async` isn't needed, and those apps only call the \
+            ones they need.
+            """,
+        )
+
         val ISSUES = listOf(
             INITIALIZED, SINGLE_MANGA_BY_URL, IMAGE_URL_STUB, IMAGE_REQUEST_FROM_SCRATCH, EMPTY_PAGES_THROW,
-            REQUEST_PER_ITEM, CLIENT_SIDE_PAGING, RANDOM_LISTING, DEFAULT_HEADERS_ARGUMENT,
+            REQUEST_PER_ITEM, CLIENT_SIDE_PAGING, RANDOM_LISTING, DEFAULT_HEADERS_ARGUMENT, EAGER_UPDATE_REQUEST,
         )
     }
 }

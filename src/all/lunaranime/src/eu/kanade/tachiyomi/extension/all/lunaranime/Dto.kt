@@ -1,7 +1,7 @@
 package eu.kanade.tachiyomi.extension.all.lunaranime
 
-import eu.kanade.tachiyomi.source.model.SChapter
-import eu.kanade.tachiyomi.source.model.SManga
+import keiyoushi.source.model.SChapter
+import keiyoushi.source.model.SManga
 import keiyoushi.utils.MarkdownDescription
 import keiyoushi.utils.parseAs
 import keiyoushi.utils.tryParse
@@ -42,33 +42,33 @@ class LunarMangaDto(
 ) {
     fun toSManga(): SManga = SManga.create().apply {
         title = this@LunarMangaDto.title
-        thumbnail_url = coverUrl
+        thumbnailUrl = coverUrl
         url = "/manga/$slug"
         author = this@LunarMangaDto.author?.trim()
         artist = this@LunarMangaDto.artist?.trim()
 
         description = MarkdownDescription.Builder()
-            .info(rating, publicationYear?.toString(), publisher, serialization.takeIf { it != publisher })
+            .info(this@LunarMangaDto.rating, publicationYear?.toString(), publisher, serialization.takeIf { it != publisher })
             .description(this@LunarMangaDto.description)
             .altTitles(alternativeTitles?.parseAs<List<String>>().orEmpty())
             .build()
 
         status = when (publicationStatus?.lowercase(Locale.ROOT)) {
-            "ongoing" -> SManga.ONGOING
-            "completed" -> SManga.COMPLETED
-            "hiatus" -> SManga.ON_HIATUS
-            "cancelled" -> SManga.CANCELLED
-            else -> SManga.UNKNOWN
+            "ongoing" -> SManga.Status.ONGOING
+            "completed" -> SManga.Status.COMPLETED
+            "hiatus" -> SManga.Status.ON_HIATUS
+            "cancelled" -> SManga.Status.CANCELLED
+            else -> SManga.Status.UNKNOWN
         }
 
-        genre = buildList {
+        genres = buildList {
             demographic?.takeIf { it.isNotBlank() }?.let { d ->
                 add(d.replaceFirstChar { it.titlecase(Locale.ROOT) })
             }
 
-            genres?.let { addAll(it.parseAs<List<String>>()) }
+            this@LunarMangaDto.genres?.let { addAll(it.parseAs<List<String>>()) }
             themes?.let { addAll(it.parseAs<List<String>>()) }
-        }.filter { it.isNotBlank() }.distinct().joinToString().ifEmpty { null }
+        }.filter { it.isNotBlank() }.distinct()
     }
 }
 
@@ -87,7 +87,7 @@ class LunarChapterDto(
     @SerialName("uploader_profile") val uploaderProfile: LunarUploaderDto?,
 ) {
     fun toSChapter(mangaSlug: String, isLocked: Boolean, showLanguage: Boolean): SChapter = SChapter.create().apply {
-        url = "/manga/$mangaSlug/$chapter?lang=$language"
+        url = "/manga/$mangaSlug/$chapter?lang=${this@LunarChapterDto.language}"
         val prefix = if (isLocked) "🔒 " else ""
         val chapterName = chapter.removeSuffix(".00").removeSuffix(".0")
         val chapterNum = "Chapter $chapterName"
@@ -102,31 +102,67 @@ class LunarChapterDto(
         } else {
             "$chapterNum: $chapterTitle"
         }
-        (chapter.toFloatOrNull() ?: this@LunarChapterDto.chapterNumber)?.let { chapter_number = it }
-        date_upload = Instant.tryParse(uploadedAt)
-        val languageCode = language.uppercase(Locale.ROOT)
+        (chapter.toFloatOrNull() ?: this@LunarChapterDto.chapterNumber)?.let { chapterNumber = it }
+        dateUpload = Instant.tryParse(uploadedAt)
+        val languageCode = this@LunarChapterDto.language.uppercase(Locale.ROOT)
         val uploader = uploaderProfile?.username?.takeIf { it.isNotBlank() }
-        scanlator = when {
-            uploader == null -> languageCode
-            showLanguage -> "$uploader ($languageCode)"
-            else -> uploader
-        }
+        scanlators = listOf(
+            when {
+                uploader == null -> languageCode
+                showLanguage -> "$uploader ($languageCode)"
+                else -> uploader
+            },
+        )
     }
 }
 
 @Serializable
-class LunarReaderState(
-    val pages: List<String>? = null,
-    val veils: List<String> = emptyList(),
-    val bottom: Boolean = false,
-    val price: Int? = null,
-    val balance: Int? = null,
-    val reason: String? = null,
-    val message: String? = null,
-    val check: Boolean = false,
-    val turnstile: Boolean = false,
-    val area: String? = null,
+class LunarPageList(
+    val slug: String?,
+    val data: LunarPageListData?,
+    val veil: List<String?>?,
+    @SerialName("cache_status") val cacheStatus: String?,
 )
+
+@Serializable
+class LunarPageListData(
+    val language: String?,
+    val images: List<String>?,
+    @SerialName("session_data") val sessionData: String?,
+    @SerialName("is_coming_soon") val isComingSoon: Boolean?,
+)
+
+@Serializable
+class LunarAccountOnly(@SerialName("account_only") val isAccountOnly: Boolean)
+
+@Serializable
+class LunarRefusal(
+    val message: String?,
+    private val error: String?,
+    private val reason: String?,
+    @SerialName("account_only") private val isAccountOnly: Boolean?,
+    @SerialName("is_password_protected") private val hasPassword: Boolean?,
+    @SerialName("is_points_locked") private val hasPrice: Boolean?,
+    private val price: Int?,
+    private val balance: Int?,
+    @SerialName("lock_groups") private val lockGroups: List<LunarLockGroup>?,
+) {
+    val pointsLock: LunarLock?
+        get() = LunarLock("points", price, balance).takeIf { hasPrice == true }
+            ?: lockGroups.orEmpty().flatMap { it.options }.find { it.step == "points" }
+
+    val needsAccount get() = isAccountOnly == true || reason?.contains("account") == true
+
+    val needsPassword get() = hasPassword == true
+
+    val isTokenRefused get() = error?.contains("token", ignoreCase = true) == true
+}
+
+@Serializable
+class LunarLockGroup(val options: List<LunarLock>)
+
+@Serializable
+class LunarLock(val step: String, val price: Int?, val balance: Int?)
 
 @Serializable
 class LunarAdPoints(val points: Int)
@@ -194,6 +230,6 @@ class LunarSimilarDto(
     fun toSManga(): SManga = SManga.create().apply {
         url = "/manga/$slug"
         title = this@LunarSimilarDto.title
-        thumbnail_url = coverUrl
+        thumbnailUrl = coverUrl
     }
 }

@@ -6,9 +6,8 @@ plugins {
 
 keiyoushi {
     name = "SpoilerPlus"
-    versionCode = 0
+    versionCode = 1
     contentWarning = ContentWarning.MIXED
-    libVersion = "1.6"
 
     source {
         lang = "ja"
@@ -18,6 +17,6 @@ keiyoushi {
     }
 
     deeplink {
-        path("/..*-raw-free/.*")
+        path("/..*")
     }
 }

@@ -6,13 +6,22 @@ plugins {
 
 keiyoushi {
     name = "Dilar"
-    versionCode = 23
+    versionCode = 24
     contentWarning = ContentWarning.SAFE
-    libVersion = "1.6"
 
     source {
         lang = "ar"
         baseUrl = "https://dilar.tube"
         versionId = 2
     }
+
+    deeplink {
+        path("/series/..*")
+        path("/reader/..*")
+    }
+}
+
+dependencies {
+    implementation(project(":lib:aessiv"))
+    implementation(project(":lib:ece"))
 }

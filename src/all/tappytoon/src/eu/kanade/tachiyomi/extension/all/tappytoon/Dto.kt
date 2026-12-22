@@ -1,6 +1,6 @@
 package eu.kanade.tachiyomi.extension.all.tappytoon
 
-import eu.kanade.tachiyomi.source.model.SManga
+import keiyoushi.source.model.SManga
 import keiyoushi.utils.MarkdownDescription
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -20,6 +20,7 @@ class Comic(
     private val slug: String,
     private val longDescription: String,
     private val posterThumbnailUrl: String,
+    private val images: Images,
     private val isHiatus: Boolean,
     override val isAccessible: Boolean,
     private val isCompleted: Boolean,
@@ -28,28 +29,35 @@ class Comic(
     private val genres: List<Name>,
     private val authors: List<Name>,
 ) : Accessible {
-    fun toSManga(matureLoginMessage: String) = SManga.create().apply {
-        url = "$slug|$id"
-        title = this@Comic.title
+    fun toSManga(matureLoginMessage: String, coverSize: String) = SManga(url = "$slug|$id", title = title).apply {
         description = MarkdownDescription.Builder()
             .description(matureLoginMessage.takeUnless { ageRating.canUserRead })
             .description(longDescription)
             .build()
-        thumbnail_url = posterThumbnailUrl
+        thumbnailUrl = images.poster?.let { "${it.url}?size=$coverSize" } ?: posterThumbnailUrl
         author = authors.joinToString().ifEmpty { null }
         artist = author
-        genre = buildList {
-            genres.mapTo(this, Name::toString)
+        genres = buildList {
+            this@Comic.genres.mapTo(this, Name::toString)
             add("Rating: $ageRating")
             if (isSuperHighQualitySupported) add("HD")
-        }.joinToString()
+        }
         status = when {
-            isCompleted -> SManga.COMPLETED
-            !isHiatus -> SManga.ONGOING
-            else -> SManga.UNKNOWN
+            isCompleted -> SManga.Status.COMPLETED
+            !isHiatus -> SManga.Status.ONGOING
+            else -> SManga.Status.UNKNOWN
         }
     }
 }
+
+@Serializable
+class Images(
+    // The poster without its title logo: the one with it stops at 420x610
+    @SerialName("cover/poster_wo_big") val poster: Poster?,
+)
+
+@Serializable
+class Poster(val url: String)
 
 @Serializable
 class AgeRating(
@@ -112,6 +120,7 @@ class Entities(val comics: Map<String, ComicSlug> = emptyMap())
 class ComicSlug(
     private val id: Int,
     val slug: String,
+    val title: String,
 ) {
     override fun toString() = "$slug|$id"
 }

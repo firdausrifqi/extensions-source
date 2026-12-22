@@ -1,6 +1,6 @@
 package eu.kanade.tachiyomi.extension.en.extrafabulouscomics
 
-import eu.kanade.tachiyomi.source.model.SChapter
+import keiyoushi.source.model.SChapter
 import keiyoushi.utils.tryParse
 import kotlinx.serialization.Serializable
 import kotlin.time.Instant
@@ -48,11 +48,11 @@ class PostDto(
     private val slug: String,
     private val firstPublishedDate: String,
 ) {
-    fun toSChapter(number: Int) = SChapter.create().apply {
+    fun toSChapter(chapterNo: Int) = SChapter.create().apply {
         url = "/$slug"
         name = title
-        chapter_number = number.toFloat()
-        date_upload = Instant.tryParse(firstPublishedDate)
+        number = chapterNo.toDouble()
+        dateUpload = Instant.tryParse(firstPublishedDate)
     }
 }
 
