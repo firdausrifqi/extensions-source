@@ -6,12 +6,12 @@ plugins {
 
 keiyoushi {
     name = "BacaKomik"
-    versionCode = 4
+    versionCode = 5
     contentWarning = ContentWarning.SAFE
     theme = "komikindo"
 
     source {
         lang = "id"
-        baseUrl = "https://bacakomik.my"
+        baseUrl = "https://bacakomik.cx"
     }
 }

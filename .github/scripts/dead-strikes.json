@@ -1,26 +1,34 @@
 {
   "komiknesia": {
     "first_dead": "2026-12-03",
-    "last_dead": "2026-12-03",
+    "last_dead": "2026-12-22",
     "last_error": "HTTP 525",
     "name": "KomikNesia",
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://v2.komiknesiaku.com"
+  },
+  "mirrorkomik": {
+    "first_dead": "2026-12-22",
+    "last_dead": "2026-12-22",
+    "last_error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>",
+    "name": "MirrorKomik",
+    "strikes": 1,
+    "url": "https://mirrorkomik.info"
   },
   "omicaso": {
     "first_dead": "2026-12-03",
-    "last_dead": "2026-12-03",
-    "last_error": "The read operation timed out",
+    "last_dead": "2026-12-22",
+    "last_error": "HTTP 521",
     "name": "Omicaso",
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://omicaso.org"
   },
   "pramramadhan": {
     "first_dead": "2026-12-03",
-    "last_dead": "2026-12-03",
-    "last_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+    "last_dead": "2026-12-22",
+    "last_error": "<urlopen error [Errno -2] Name or service not known>",
     "name": "Pramramadhan",
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://01.pramramadhan.my.id"
   }
 }

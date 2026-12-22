@@ -6,12 +6,12 @@ plugins {
 
 keiyoushi {
     name = "KlikManga"
-    versionCode = 5
+    versionCode = 6
     contentWarning = ContentWarning.SAFE
     theme = "madara"
 
     source {
         lang = "id"
-        baseUrl = "https://klikmanga.org"
+        baseUrl = "https://v1.klikmanga.net"
     }
 }

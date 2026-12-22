@@ -6,12 +6,12 @@ plugins {
 
 keiyoushi {
     name = "Keikomik"
-    versionCode = 1
+    versionCode = 2
     contentWarning = ContentWarning.MIXED
 
     source {
         lang = "id"
-        baseUrl = "https://keikomik.net"
+        baseUrl = "https://keikomik.site"
     }
 
     deeplink {
