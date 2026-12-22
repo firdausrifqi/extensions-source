@@ -12,13 +12,13 @@
         "name": "Akuma",
         "packageName": "eu.kanade.tachiyomi.extension.all.akuma",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.akuma-v1.6.11.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/akuma/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.akuma-v1.6.11.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.akuma-v1.6.12.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/akuma/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.akuma-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -189,9 +189,9 @@
         "name": "Comick (Unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.all.comicklive",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.comicklive-v1.6.9.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/comicklive/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.comicklive-v1.6.9.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.comicklive-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/comicklive/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.comicklive-v1.6.9.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106009",
@@ -214,9 +214,9 @@
         "name": "3Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.hentai3",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.hentai3-v1.6.9.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/hentai3/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.hentai3-v1.6.9.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.hentai3-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/hentai3/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.hentai3-v1.6.9.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106009",
@@ -397,13 +397,13 @@
         "name": "HentaiHand",
         "packageName": "eu.kanade.tachiyomi.extension.all.hentaihand",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.hentaihand-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/hentaihand/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.hentaihand-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.hentaihand-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/hentaihand/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.hentaihand-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -616,9 +616,9 @@
         "name": "IMHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.imhentai",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.imhentai-v1.6.28.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/imhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.imhentai-v1.6.28.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.imhentai-v1.6.28.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/imhentai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.imhentai-v1.6.28.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106028",
@@ -676,189 +676,12 @@
         ]
       },
       {
-        "name": "Kagane",
-        "packageName": "eu.kanade.tachiyomi.extension.all.kagane",
-        "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.kagane-v1.6.42.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/kagane/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.kagane-v1.6.42.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "4024736764982024684",
-            "name": "Kagane",
-            "language": "en",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "1157710231944574609",
-            "name": "Kagane",
-            "language": "ja",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "1720654391539317254",
-            "name": "Kagane",
-            "language": "ko",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "538178062602483073",
-            "name": "Kagane",
-            "language": "zh",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "6291099060619088371",
-            "name": "Kagane",
-            "language": "es",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "3249170492103400191",
-            "name": "Kagane",
-            "language": "es-419",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "6053574930456302165",
-            "name": "Kagane",
-            "language": "fr",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "253007717341293260",
-            "name": "Kagane",
-            "language": "de",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "3281832279225761326",
-            "name": "Kagane",
-            "language": "pt",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "8929946374100381402",
-            "name": "Kagane",
-            "language": "pt-BR",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "8751507648303673848",
-            "name": "Kagane",
-            "language": "ru",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "1471532184931679941",
-            "name": "Kagane",
-            "language": "it",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "7702420917357144001",
-            "name": "Kagane",
-            "language": "id",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "8791972639916297003",
-            "name": "Kagane",
-            "language": "vi",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "2006734767320263070",
-            "name": "Kagane",
-            "language": "th",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "1008382500205235233",
-            "name": "Kagane",
-            "language": "pl",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "9016992318016575502",
-            "name": "Kagane",
-            "language": "hi",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          },
-          {
-            "id": "7861921616625741963",
-            "name": "Kagane",
-            "language": "ar",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
-          }
-        ]
-      },
-      {
         "name": "Manga Ball",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaball",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangaball-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangaball/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangaball-v1.6.8.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangaball-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangaball/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangaball-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -1123,13 +946,13 @@
         "name": "MangaDex",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangadex-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangadex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangadex-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangadex-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangadex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangadex-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1510,13 +1333,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangafire-v1.6.41.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangafire-v1.6.41.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangafire-v1.6.44.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangafire/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangafire-v1.6.44.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106041",
-        "versionName": "1.6.41",
+        "versionCode": "106044",
+        "versionName": "1.6.44",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1567,13 +1390,13 @@
         "name": "MANGA Plus by SHUEISHA",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangaplus-v1.6.69.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangaplus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.mangaplus-v1.6.69.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangaplus-v1.6.70.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/mangaplus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.mangaplus-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106069",
-        "versionName": "1.6.69",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1636,9 +1459,9 @@
         "name": "Manhwa18.cc",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhwa18cc",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.manhwa18cc-v1.6.67.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/manhwa18cc/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.manhwa18cc-v1.6.67.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.manhwa18cc-v1.6.67.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/manhwa18cc/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.manhwa18cc-v1.6.67.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106067",
@@ -1669,9 +1492,9 @@
         "name": "Manhwa18.net",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhwa18net",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.manhwa18net-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/manhwa18net/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.manhwa18net-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.manhwa18net-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/manhwa18net/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.manhwa18net-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1690,9 +1513,9 @@
         "name": "NHentai.xxx",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentaixxx",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.nhentaixxx-v1.6.13.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/lib-multisrc/galleryadults/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.nhentaixxx-v1.6.13.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.nhentaixxx-v1.6.13.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/lib-multisrc/galleryadults/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.nhentaixxx-v1.6.13.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106013",
@@ -1729,9 +1552,9 @@
         "name": "SayManhwa",
         "packageName": "eu.kanade.tachiyomi.extension.all.saymanhwa",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.saymanhwa-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/saymanhwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.saymanhwa-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.saymanhwa-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/saymanhwa/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.saymanhwa-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -1900,13 +1723,13 @@
         "name": "Webtoons.com",
         "packageName": "eu.kanade.tachiyomi.extension.all.webtoons",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.webtoons-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/webtoons/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-all.webtoons-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.webtoons-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/all/webtoons/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-all.webtoons-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1957,13 +1780,13 @@
         "name": "Vortex Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.arvenscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.arvenscans-v1.6.91.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/vortexscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.arvenscans-v1.6.91.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.arvenscans-v1.6.93.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/vortexscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.arvenscans-v1.6.93.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106091",
-        "versionName": "1.6.91",
+        "versionCode": "106093",
+        "versionName": "1.6.93",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1978,9 +1801,9 @@
         "name": "Asura Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.asurascans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.asurascans-v1.6.72.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/asurascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.asurascans-v1.6.72.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.asurascans-v1.6.72.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/asurascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.asurascans-v1.6.72.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106072",
@@ -1999,9 +1822,9 @@
         "name": "Flame Comics",
         "packageName": "eu.kanade.tachiyomi.extension.en.flamecomics",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.flamecomics-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/flamecomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.flamecomics-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.flamecomics-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/flamecomics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.flamecomics-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2020,13 +1843,13 @@
         "name": "HentaiNexus",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentainexus",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hentainexus-v1.6.22.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hentainexus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hentainexus-v1.6.22.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hentainexus-v1.6.23.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hentainexus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hentainexus-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2041,9 +1864,9 @@
         "name": "HentaiRead",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentairead",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hentairead-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hentairead/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hentairead-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hentairead-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hentairead/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hentairead-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -2062,9 +1885,9 @@
         "name": "Hiperdex",
         "packageName": "eu.kanade.tachiyomi.extension.en.hiperdex",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hiperdex-v1.6.92.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hiperdex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.hiperdex-v1.6.92.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hiperdex-v1.6.92.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/hiperdex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.hiperdex-v1.6.92.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106092",
@@ -2083,13 +1906,13 @@
         "name": "MangaK",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangabuddy",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.mangabuddy-v1.6.40.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/mangabuddy/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.mangabuddy-v1.6.40.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.mangabuddy-v1.6.45.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/mangabuddy/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.mangabuddy-v1.6.45.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106040",
-        "versionName": "1.6.40",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2104,13 +1927,13 @@
         "name": "MangaKatana",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangakatana",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.mangakatana-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/mangakatana/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.mangakatana-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.mangakatana-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/mangakatana/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.mangakatana-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2125,13 +1948,13 @@
         "name": "Manhua Plus",
         "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplus",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.manhuaplus-v1.6.70.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/manhuaplus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.manhuaplus-v1.6.70.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.manhuaplus-v1.6.74.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/manhuaplus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.manhuaplus-v1.6.74.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106074",
+        "versionName": "1.6.74",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2146,9 +1969,9 @@
         "name": "Manhwa18",
         "packageName": "eu.kanade.tachiyomi.extension.en.manhwa18",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.manhwa18-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/manhwa18/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.manhwa18-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.manhwa18-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/manhwa18/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.manhwa18-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2167,13 +1990,13 @@
         "name": "Omega Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.omegascans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.omegascans-v1.6.53.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/omegascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.omegascans-v1.6.53.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.omegascans-v1.6.54.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/omegascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.omegascans-v1.6.54.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106053",
-        "versionName": "1.6.53",
+        "versionCode": "106054",
+        "versionName": "1.6.54",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2188,13 +2011,13 @@
         "name": "ToonGod",
         "packageName": "eu.kanade.tachiyomi.extension.en.toongod",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.toongod-v1.6.67.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/toongod/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.toongod-v1.6.67.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.toongod-v1.6.71.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/toongod/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.toongod-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2209,13 +2032,13 @@
         "name": "Toonily",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonily",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.toonily-v1.6.81.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/toonily/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.toonily-v1.6.81.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.toonily-v1.6.85.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/toonily/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.toonily-v1.6.85.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106081",
-        "versionName": "1.6.81",
+        "versionCode": "106085",
+        "versionName": "1.6.85",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2230,13 +2053,13 @@
         "name": "WebtoonXYZ",
         "packageName": "eu.kanade.tachiyomi.extension.en.webtoonxyz",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.webtoonxyz-v1.6.66.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/webtoonxyz/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/c82b720/tachiyomi-en.webtoonxyz-v1.6.66.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.webtoonxyz-v1.6.70.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/en/webtoonxyz/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-en.webtoonxyz-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2251,9 +2074,9 @@
         "name": "Luvyaa",
         "packageName": "eu.kanade.tachiyomi.extension.id.Luvyaa",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.Luvyaa-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/Luvyaa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.Luvyaa-v1.6.8.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.Luvyaa-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/Luvyaa/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.Luvyaa-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -2272,13 +2095,13 @@
         "name": "Aarlas",
         "packageName": "eu.kanade.tachiyomi.extension.id.aarlas",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.aarlas-v1.6.22.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/aarlas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.aarlas-v1.6.22.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.aarlas-v1.6.23.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/aarlas/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.aarlas-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2290,23 +2113,23 @@
         ]
       },
       {
-        "name": "Ainz Scans ID",
+        "name": "Ainz Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ainzscansid-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ainzscansid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ainzscansid-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ainzscansid-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ainzscansid/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ainzscansid-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6828652413569586396",
-            "name": "Ainz Scans ID",
+            "name": "Ainz Scans",
             "language": "id",
-            "homeUrl": "https://v3.ainzscans01.com"
+            "homeUrl": "https://v1.ainzscans.uk"
           }
         ]
       },
@@ -2314,9 +2137,9 @@
         "name": "APKOMIK",
         "packageName": "eu.kanade.tachiyomi.extension.id.apkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.apkomik-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/apkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.apkomik-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.apkomik-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/apkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.apkomik-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2335,9 +2158,9 @@
         "name": "Area Komik",
         "packageName": "eu.kanade.tachiyomi.extension.id.areakomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.areakomik-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/areakomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.areakomik-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.areakomik-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/areakomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.areakomik-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2356,13 +2179,13 @@
         "name": "Astral Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.astralscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.astralscans-v1.6.13.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/astralscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.astralscans-v1.6.13.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.astralscans-v1.6.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/astralscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.astralscans-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2377,20 +2200,20 @@
         "name": "BacaKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.bacakomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacakomik-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacakomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacakomik-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacakomik-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacakomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacakomik-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4383360263234319058",
             "name": "BacaKomik",
             "language": "id",
-            "homeUrl": "https://bacakomik.my"
+            "homeUrl": "https://bacakomik.cx"
           }
         ]
       },
@@ -2398,9 +2221,9 @@
         "name": "BacaKomik.pics",
         "packageName": "eu.kanade.tachiyomi.extension.id.bacakomikpics",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacakomikpics-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacakomikpics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacakomikpics-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacakomikpics-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacakomikpics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacakomikpics-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2419,13 +2242,13 @@
         "name": "Bacami",
         "packageName": "eu.kanade.tachiyomi.extension.id.bacami",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacami-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacami/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.bacami-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacami-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/bacami/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.bacami-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2440,9 +2263,9 @@
         "name": "BLKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.blkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.blkomik-v1.6.12.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/blkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.blkomik-v1.6.12.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.blkomik-v1.6.12.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/blkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.blkomik-v1.6.12.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106012",
@@ -2461,13 +2284,13 @@
         "name": "CGBUM",
         "packageName": "eu.kanade.tachiyomi.extension.id.cgbum",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.cgbum-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/cgbum/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.cgbum-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.cgbum-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/cgbum/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.cgbum-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2482,9 +2305,9 @@
         "name": "Comicaso",
         "packageName": "eu.kanade.tachiyomi.extension.id.comicaso",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.comicaso-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/comicaso/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.comicaso-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.comicaso-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/comicaso/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.comicaso-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -2508,13 +2331,13 @@
         "name": "CosmicScans",
         "packageName": "eu.kanade.tachiyomi.extension.id.cosmicscansid",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.cosmicscansid-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/cosmicscansid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.cosmicscansid-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.cosmicscansid-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/cosmicscansid/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.cosmicscansid-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2529,9 +2352,9 @@
         "name": "CrotPedia",
         "packageName": "eu.kanade.tachiyomi.extension.id.crotpedia",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.crotpedia-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/crotpedia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.crotpedia-v1.6.6.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.crotpedia-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/crotpedia/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.crotpedia-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -2550,9 +2373,9 @@
         "name": "Dojing.net",
         "packageName": "eu.kanade.tachiyomi.extension.id.dojingnet",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.dojingnet-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/dojingnet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.dojingnet-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.dojingnet-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/dojingnet/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.dojingnet-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2571,9 +2394,9 @@
         "name": "Doujindesu",
         "packageName": "eu.kanade.tachiyomi.extension.id.doujindesu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.doujindesu-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/doujindesu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.doujindesu-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.doujindesu-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/doujindesu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.doujindesu-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2592,9 +2415,9 @@
         "name": "Doujinku",
         "packageName": "eu.kanade.tachiyomi.extension.id.doujinku",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.doujinku-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/doujinku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.doujinku-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.doujinku-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/doujinku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.doujinku-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2613,20 +2436,20 @@
         "name": "DreamTeams Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.dreamteamsscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.dreamteamsscans-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/dreamteamsscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.dreamteamsscans-v1.6.6.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.dreamteamsscans-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/dreamteamsscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.dreamteamsscans-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "4473891485969679132",
             "name": "DreamTeams Scans",
             "language": "id",
-            "homeUrl": "https://dreamteams.space"
+            "homeUrl": "https://dreamteams.ink"
           }
         ]
       },
@@ -2634,9 +2457,9 @@
         "name": "Hatsu",
         "packageName": "eu.kanade.tachiyomi.extension.id.hatsu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hatsu-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hatsu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hatsu-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hatsu-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hatsu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hatsu-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2655,9 +2478,9 @@
         "name": "Hentai Crot",
         "packageName": "eu.kanade.tachiyomi.extension.id.hentaicrot",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hentaicrot-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hentaicrot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hentaicrot-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hentaicrot-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hentaicrot/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hentaicrot-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2676,13 +2499,13 @@
         "name": "Holotoon",
         "packageName": "eu.kanade.tachiyomi.extension.id.holotoon",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.holotoon-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/holotoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.holotoon-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.holotoon-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/holotoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.holotoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2697,13 +2520,13 @@
         "name": "Hwago",
         "packageName": "eu.kanade.tachiyomi.extension.id.hwago",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hwago-v1.6.60.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hwago/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.hwago-v1.6.60.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hwago-v1.6.61.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/hwago/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.hwago-v1.6.61.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106060",
-        "versionName": "1.6.60",
+        "versionCode": "106061",
+        "versionName": "1.6.61",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2718,13 +2541,13 @@
         "name": "ReYume",
         "packageName": "eu.kanade.tachiyomi.extension.id.inazumanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.inazumanga-v1.6.49.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/inazumanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.inazumanga-v1.6.49.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.inazumanga-v1.6.50.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/inazumanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.inazumanga-v1.6.50.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106049",
-        "versionName": "1.6.49",
+        "versionCode": "106050",
+        "versionName": "1.6.50",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2739,13 +2562,13 @@
         "name": "IniOtaku",
         "packageName": "eu.kanade.tachiyomi.extension.id.iniotaku",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.iniotaku-v1.6.19.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/iniotaku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.iniotaku-v1.6.19.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.iniotaku-v1.6.20.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/iniotaku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.iniotaku-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2760,9 +2583,9 @@
         "name": "Izanami Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.izanamiscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.izanamiscans-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/izanamiscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.izanamiscans-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.izanamiscans-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/izanamiscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.izanamiscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2781,9 +2604,9 @@
         "name": "Kanzenin",
         "packageName": "eu.kanade.tachiyomi.extension.id.kanzenin",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kanzenin-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/lib-multisrc/mangathemesia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kanzenin-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kanzenin-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/lib-multisrc/mangathemesia/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kanzenin-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2802,20 +2625,20 @@
         "name": "Keikomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.keikomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.keikomik-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/keikomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.keikomik-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.keikomik-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/keikomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.keikomik-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "9193340322612780041",
             "name": "Keikomik",
             "language": "id",
-            "homeUrl": "https://keikomik.net"
+            "homeUrl": "https://keikomik.site"
           }
         ]
       },
@@ -2823,20 +2646,20 @@
         "name": "Kiryuu",
         "packageName": "eu.kanade.tachiyomi.extension.id.kiryuu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kiryuu-v1.6.61.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kiryuu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kiryuu-v1.6.61.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kiryuu-v1.6.62.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kiryuu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kiryuu-v1.6.62.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106061",
-        "versionName": "1.6.61",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "3639673976007021338",
             "name": "Kiryuu",
             "language": "id",
-            "homeUrl": "https://v7.kiryuu.to"
+            "homeUrl": "https://v8.kiryuu.to"
           }
         ]
       },
@@ -2844,20 +2667,20 @@
         "name": "KlikManga",
         "packageName": "eu.kanade.tachiyomi.extension.id.klikmanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.klikmanga-v1.6.67.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/klikmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.klikmanga-v1.6.67.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.klikmanga-v1.6.72.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/klikmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.klikmanga-v1.6.72.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106072",
+        "versionName": "1.6.72",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5213948951740602020",
             "name": "KlikManga",
             "language": "id",
-            "homeUrl": "https://klikmanga.org"
+            "homeUrl": "https://v1.klikmanga.net"
           }
         ]
       },
@@ -2865,9 +2688,9 @@
         "name": "Kombatch",
         "packageName": "eu.kanade.tachiyomi.extension.id.kombatch",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kombatch-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kombatch/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kombatch-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kombatch-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kombatch/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kombatch-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2886,9 +2709,9 @@
         "name": "Komik AV",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikav",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikav-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikav/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikav-v1.6.8.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikav-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikav/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikav-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -2907,9 +2730,9 @@
         "name": "VoraToon",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikcast",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikcast-v1.6.93.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/voratoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikcast-v1.6.93.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikcast-v1.6.93.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/voratoon/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikcast-v1.6.93.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106093",
@@ -2928,9 +2751,9 @@
         "name": "Komik Dewasa",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikdewasa",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikdewasa-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikdewasa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikdewasa-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikdewasa-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikdewasa/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikdewasa-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2949,9 +2772,9 @@
         "name": "Komik Dewasa Art",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikdewasaart",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikdewasaart-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikdewasaart/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikdewasaart-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikdewasaart-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikdewasaart/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikdewasaart-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2970,20 +2793,20 @@
         "name": "Komikindo",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikindo",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikindo-v1.6.13.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikindo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikindo-v1.6.13.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikindo-v1.6.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikindo/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikindo-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1210328269637877420",
             "name": "Komikindo",
             "language": "id",
-            "homeUrl": "https://komikindo.click"
+            "homeUrl": "https://komikindo.blog"
           }
         ]
       },
@@ -2991,20 +2814,20 @@
         "name": "KomikIndoID",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikindoid",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikindoid-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikindoid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikindoid-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikindoid-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikindoid/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikindoid-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5384836574731339537",
             "name": "KomikIndoID",
             "language": "id",
-            "homeUrl": "https://komikindo.ch"
+            "homeUrl": "https://komikindo.sh"
           }
         ]
       },
@@ -3012,9 +2835,9 @@
         "name": "Komikmu",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikmu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikmu-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikmu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikmu-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikmu-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikmu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikmu-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3033,9 +2856,9 @@
         "name": "KomikNesia",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiknesia",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiknesia-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiknesia/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiknesia-v1.6.6.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknesia-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiknesia/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknesia-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -3054,9 +2877,9 @@
         "name": "Komik Next G Online",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiknextgonline",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiknextgonline-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiknextgonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiknextgonline-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknextgonline-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiknextgonline/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknextgonline-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3075,9 +2898,9 @@
         "name": "KomikRealm",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikrealm",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikrealm-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikrealm/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikrealm-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikrealm-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikrealm/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikrealm-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3096,9 +2919,9 @@
         "name": "Komik Station",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikstation",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikstation-v1.6.10.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikstation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikstation-v1.6.10.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikstation-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikstation/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikstation-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -3117,9 +2940,9 @@
         "name": "Komiktap",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiktap",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiktap-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiktap/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiktap-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiktap-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiktap/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiktap-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -3138,9 +2961,9 @@
         "name": "Komiku",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiku",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiku-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komiku-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiku-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiku-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -3159,9 +2982,9 @@
         "name": "Komiku.com",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikucom",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikucom-v1.6.38.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikucom/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikucom-v1.6.38.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikucom-v1.6.38.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikucom/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikucom-v1.6.38.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106038",
@@ -3180,9 +3003,9 @@
         "name": "Komikzoid",
         "packageName": "eu.kanade.tachiyomi.extension.id.komikzoid",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikzoid-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikzoid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.komikzoid-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikzoid-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komikzoid/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komikzoid-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3201,9 +3024,9 @@
         "name": "KoronaxScan",
         "packageName": "eu.kanade.tachiyomi.extension.id.koronaxscan",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.koronaxscan-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/koronaxscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.koronaxscan-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.koronaxscan-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/koronaxscan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.koronaxscan-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3222,20 +3045,20 @@
         "name": "KumaPoi",
         "packageName": "eu.kanade.tachiyomi.extension.id.kumapoi",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kumapoi-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kumapoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kumapoi-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumapoi-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kumapoi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumapoi-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "5075847076783200426",
             "name": "KumaPoi",
             "language": "id",
-            "homeUrl": "https://kumapoi.info"
+            "homeUrl": "https://kumapoi.cc"
           }
         ]
       },
@@ -3243,13 +3066,13 @@
         "name": "KumoPoi",
         "packageName": "eu.kanade.tachiyomi.extension.id.kumopoi",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kumopoi-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kumopoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kumopoi-v1.6.6.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumopoi-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kumopoi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumopoi-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3264,9 +3087,9 @@
         "name": "Kuro Manga",
         "packageName": "eu.kanade.tachiyomi.extension.id.kuromanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kuromanga-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kuromanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.kuromanga-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kuromanga-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kuromanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kuromanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -3285,13 +3108,13 @@
         "name": "LepoyTL",
         "packageName": "eu.kanade.tachiyomi.extension.id.lepoytl",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lepoytl-v1.6.22.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lepoytl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lepoytl-v1.6.22.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lepoytl-v1.6.23.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lepoytl/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lepoytl-v1.6.23.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106022",
-        "versionName": "1.6.22",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3306,13 +3129,13 @@
         "name": "Lightsaber Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.id.lightsaberscanlation",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lightsaberscanlation-v1.6.19.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lightsaberscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lightsaberscanlation-v1.6.19.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lightsaberscanlation-v1.6.20.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lightsaberscanlation/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lightsaberscanlation-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3327,20 +3150,20 @@
         "name": "LumosKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.lumoskomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lumoskomik-v1.6.59.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lumoskomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.lumoskomik-v1.6.59.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lumoskomik-v1.6.60.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/lumoskomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.lumoskomik-v1.6.60.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106059",
-        "versionName": "1.6.59",
+        "versionCode": "106060",
+        "versionName": "1.6.60",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "2530259860313477889",
             "name": "LumosKomik",
             "language": "id",
-            "homeUrl": "https://03.lumosgg.com"
+            "homeUrl": "https://01.lumosgg.top"
           }
         ]
       },
@@ -3348,9 +3171,9 @@
         "name": "Maid - Manga",
         "packageName": "eu.kanade.tachiyomi.extension.id.maidmanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.maidmanga-v1.6.16.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/maidmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.maidmanga-v1.6.16.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.maidmanga-v1.6.16.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/maidmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.maidmanga-v1.6.16.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106016",
@@ -3369,9 +3192,9 @@
         "name": "Manga Can",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangacan",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangacan-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangacan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangacan-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangacan-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangacan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangacan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -3390,9 +3213,9 @@
         "name": "Mangalay",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangalay",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangalay-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangalay/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangalay-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangalay-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangalay/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangalay-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3411,9 +3234,9 @@
         "name": "Mangapoi",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangapoi",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/3d72bed/tachiyomi-id.mangapoi-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangapoi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/3d72bed/tachiyomi-id.mangapoi-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangapoi-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangapoi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangapoi-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -3432,9 +3255,9 @@
         "name": "Mangasusu",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangasusu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangasusu-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangasusu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangasusu-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangasusu-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mangasusu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangasusu-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -3453,20 +3276,20 @@
         "name": "Ikiru",
         "packageName": "eu.kanade.tachiyomi.extension.id.mangatale",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangatale-v1.6.66.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ikiru/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mangatale-v1.6.66.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangatale-v1.6.67.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ikiru/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mangatale-v1.6.67.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "2471382203854600486",
             "name": "Ikiru",
             "language": "id",
-            "homeUrl": "https://v1.ikiru.wtf"
+            "homeUrl": "https://v1.ikiru.ws"
           }
         ]
       },
@@ -3474,9 +3297,9 @@
         "name": "ManhwaDesu",
         "packageName": "eu.kanade.tachiyomi.extension.id.manhwadesu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwadesu-v1.6.17.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwadesu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwadesu-v1.6.17.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwadesu-v1.6.17.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwadesu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwadesu-v1.6.17.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106017",
@@ -3495,13 +3318,13 @@
         "name": "Manhwa Indo",
         "packageName": "eu.kanade.tachiyomi.extension.id.manhwaindo",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwaindo-v1.6.14.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwaindo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwaindo-v1.6.14.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwaindo-v1.6.15.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwaindo/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwaindo-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3516,9 +3339,9 @@
         "name": "ManhwaLand.baby (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.id.manhwalandbaby",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalandbaby-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalandbaby/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalandbaby-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalandbaby-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalandbaby/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalandbaby-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3537,13 +3360,13 @@
         "name": "ManhwaLand.mom",
         "packageName": "eu.kanade.tachiyomi.extension.id.manhwalandmom",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalandmom-v1.6.13.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalandmom/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalandmom-v1.6.13.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalandmom-v1.6.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalandmom/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalandmom-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3558,9 +3381,9 @@
         "name": "Manhwa List",
         "packageName": "eu.kanade.tachiyomi.extension.id.manhwalistid",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalistid-v1.6.10.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalistid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.manhwalistid-v1.6.10.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalistid-v1.6.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/manhwalistid/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.manhwalistid-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -3579,20 +3402,20 @@
         "name": "MG Komik",
         "packageName": "eu.kanade.tachiyomi.extension.id.mgkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mgkomik-v1.6.81.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mgkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mgkomik-v1.6.81.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mgkomik-v1.6.82.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mgkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mgkomik-v1.6.82.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106081",
-        "versionName": "1.6.81",
+        "versionCode": "106082",
+        "versionName": "1.6.82",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "385263422541320229",
             "name": "MG Komik",
             "language": "id",
-            "homeUrl": "https://web1.mgkomik.cc"
+            "homeUrl": "https://one.mgkomik.to"
           }
         ]
       },
@@ -3600,9 +3423,9 @@
         "name": "Mihentai",
         "packageName": "eu.kanade.tachiyomi.extension.id.mihentai",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mihentai-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mihentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mihentai-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mihentai-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mihentai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mihentai-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -3621,9 +3444,9 @@
         "name": "MikoRoku",
         "packageName": "eu.kanade.tachiyomi.extension.id.mikoroku",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mikoroku-v1.6.24.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mikoroku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mikoroku-v1.6.24.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mikoroku-v1.6.24.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mikoroku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mikoroku-v1.6.24.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106024",
@@ -3646,9 +3469,9 @@
         "name": "MirrorKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.mirrorkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mirrorkomik-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mirrorkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mirrorkomik-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mirrorkomik-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mirrorkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mirrorkomik-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3667,9 +3490,9 @@
         "name": "MyNimeku",
         "packageName": "eu.kanade.tachiyomi.extension.id.mynimeku",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mynimeku-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mynimeku/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.mynimeku-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mynimeku-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/mynimeku/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.mynimeku-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3688,9 +3511,9 @@
         "name": "Narasi Ninja",
         "packageName": "eu.kanade.tachiyomi.extension.id.narasininja",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.narasininja-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/narasininja/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.narasininja-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.narasininja-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/narasininja/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.narasininja-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -3709,13 +3532,13 @@
         "name": "Natsu",
         "packageName": "eu.kanade.tachiyomi.extension.id.natsu",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.natsu-v1.6.42.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/natsu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.natsu-v1.6.42.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.natsu-v1.6.43.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/natsu/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.natsu-v1.6.43.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
+        "versionCode": "106043",
+        "versionName": "1.6.43",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3730,13 +3553,13 @@
         "name": "NgamenKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.ngamenkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ngamenkomik-v1.6.20.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ngamenkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ngamenkomik-v1.6.20.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ngamenkomik-v1.6.21.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ngamenkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ngamenkomik-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3751,9 +3574,9 @@
         "name": "Ngomik (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.id.ngomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ngomik-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ngomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ngomik-v1.6.8.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ngomik-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ngomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ngomik-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -3772,9 +3595,9 @@
         "name": "Noromax",
         "packageName": "eu.kanade.tachiyomi.extension.id.noromax",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.noromax-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/noromax/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.noromax-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.noromax-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/noromax/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.noromax-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -3793,9 +3616,9 @@
         "name": "Omicaso",
         "packageName": "eu.kanade.tachiyomi.extension.id.omicaso",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.omicaso-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/omicaso/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.omicaso-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.omicaso-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/omicaso/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.omicaso-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -3814,13 +3637,13 @@
         "name": "Ota Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.otascans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.otascans-v1.6.67.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/otascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.otascans-v1.6.67.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.otascans-v1.6.71.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/otascans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.otascans-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3835,9 +3658,9 @@
         "name": "Pix Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.id.pixhentai",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.pixhentai-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/pixhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.pixhentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pixhentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/pixhentai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pixhentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -3856,9 +3679,9 @@
         "name": "Pramramadhan",
         "packageName": "eu.kanade.tachiyomi.extension.id.pramramadhan",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.pramramadhan-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/pramramadhan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.pramramadhan-v1.6.4.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pramramadhan-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/pramramadhan/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pramramadhan-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -3877,9 +3700,9 @@
         "name": "Riztranslation",
         "packageName": "eu.kanade.tachiyomi.extension.id.riztranslation",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.riztranslation-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/riztranslation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.riztranslation-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.riztranslation-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/riztranslation/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.riztranslation-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3895,12 +3718,33 @@
         ]
       },
       {
+        "name": "Roseveil",
+        "packageName": "eu.kanade.tachiyomi.extension.id.roseveil",
+        "resources": {
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.roseveil-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/roseveil/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.roseveil-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5328028029485519937",
+            "name": "Roseveil",
+            "language": "id",
+            "homeUrl": "https://roseveil.my.id"
+          }
+        ]
+      },
+      {
         "name": "Rosyscans",
         "packageName": "eu.kanade.tachiyomi.extension.id.rosyscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.rosyscans-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/rosyscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.rosyscans-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.rosyscans-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/rosyscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.rosyscans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3919,9 +3763,9 @@
         "name": "Ryukomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.ryukomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ryukomik-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ryukomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.ryukomik-v1.6.3.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ryukomik-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/ryukomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.ryukomik-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -3940,9 +3784,9 @@
         "name": "Sasangeyou",
         "packageName": "eu.kanade.tachiyomi.extension.id.sasangeyou",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sasangeyou-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sasangeyou/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sasangeyou-v1.6.2.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sasangeyou-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sasangeyou/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sasangeyou-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -3961,13 +3805,13 @@
         "name": "Sekte Doujin",
         "packageName": "eu.kanade.tachiyomi.extension.id.sektedoujin",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sektedoujin-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sektedoujin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sektedoujin-v1.6.8.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sektedoujin-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sektedoujin/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sektedoujin-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3982,9 +3826,9 @@
         "name": "Sekte Komik",
         "packageName": "eu.kanade.tachiyomi.extension.id.sektekomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sektekomik-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sektekomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.sektekomik-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sektekomik-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/sektekomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.sektekomik-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -4003,9 +3847,9 @@
         "name": "Shinigami",
         "packageName": "eu.kanade.tachiyomi.extension.id.shinigami",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shinigami-v1.6.86.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shinigami/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shinigami-v1.6.86.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shinigami-v1.6.86.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shinigami/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shinigami-v1.6.86.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106086",
@@ -4024,13 +3868,13 @@
         "name": "Shiro Doujin",
         "packageName": "eu.kanade.tachiyomi.extension.id.shirodoujin",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shirodoujin-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shirodoujin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shirodoujin-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shirodoujin-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shirodoujin/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shirodoujin-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4045,13 +3889,13 @@
         "name": "ShiyuraSub",
         "packageName": "eu.kanade.tachiyomi.extension.id.shiyurasub",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shiyurasub-v1.6.20.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shiyurasub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.shiyurasub-v1.6.20.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shiyurasub-v1.6.21.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/shiyurasub/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.shiyurasub-v1.6.21.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
+        "versionCode": "106021",
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4066,9 +3910,9 @@
         "name": "Siikomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.siimanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.siimanga-v1.6.62.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/siimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.siimanga-v1.6.62.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.siimanga-v1.6.62.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/siimanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.siimanga-v1.6.62.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106062",
@@ -4087,9 +3931,9 @@
         "name": "Softkomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.softkomik-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/softkomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.softkomik-v1.6.7.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.softkomik-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/softkomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.softkomik-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -4112,13 +3956,13 @@
         "name": "Soul Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.soulscans-v1.6.9.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/soulscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.soulscans-v1.6.9.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.soulscans-v1.6.11.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/soulscans/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.soulscans-v1.6.11.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106011",
+        "versionName": "1.6.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4133,9 +3977,9 @@
         "name": "Story About Us",
         "packageName": "eu.kanade.tachiyomi.extension.id.storyaboutus",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.storyaboutus-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/storyaboutus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.storyaboutus-v1.6.1.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.storyaboutus-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/storyaboutus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.storyaboutus-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -4154,9 +3998,9 @@
         "name": "TheManga",
         "packageName": "eu.kanade.tachiyomi.extension.id.themanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.themanga-v1.6.51.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/themanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.themanga-v1.6.51.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.themanga-v1.6.51.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/themanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.themanga-v1.6.51.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106051",
@@ -4172,12 +4016,33 @@
         ]
       },
       {
+        "name": "Thrive.moe",
+        "packageName": "eu.kanade.tachiyomi.extension.id.thrivemoe",
+        "resources": {
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.thrivemoe-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/thrivemoe/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.thrivemoe-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7393757347027318072",
+            "name": "Thrive.moe",
+            "language": "id",
+            "homeUrl": "https://thrive.moe"
+          }
+        ]
+      },
+      {
         "name": "West Manga",
         "packageName": "eu.kanade.tachiyomi.extension.id.westmanga",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.westmanga-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/westmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.westmanga-v1.6.6.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.westmanga-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/westmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.westmanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -4200,9 +4065,9 @@
         "name": "Wurmz",
         "packageName": "eu.kanade.tachiyomi.extension.id.wurmz",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.wurmz-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/wurmz/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.wurmz-v1.6.5.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.wurmz-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/wurmz/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.wurmz-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -4221,13 +4086,13 @@
         "name": "Kaguya",
         "packageName": "eu.kanade.tachiyomi.extension.id.yubikiri",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.yubikiri-v1.6.67.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kaguya/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/be6d94d/tachiyomi-id.yubikiri-v1.6.67.jar"
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.yubikiri-v1.6.68.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kaguya/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.yubikiri-v1.6.68.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
