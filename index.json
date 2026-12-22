@@ -2853,27 +2853,6 @@
         ]
       },
       {
-        "name": "KomikNesia",
-        "packageName": "eu.kanade.tachiyomi.extension.id.komiknesia",
-        "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknesia-v1.6.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/komiknesia/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.komiknesia-v1.6.6.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "8916278596443930510",
-            "name": "KomikNesia",
-            "language": "id",
-            "homeUrl": "https://v2.komiknesiaku.com"
-          }
-        ]
-      },
-      {
         "name": "Komik Next G Online",
         "packageName": "eu.kanade.tachiyomi.extension.id.komiknextgonline",
         "resources": {
@@ -3613,27 +3592,6 @@
         ]
       },
       {
-        "name": "Omicaso",
-        "packageName": "eu.kanade.tachiyomi.extension.id.omicaso",
-        "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.omicaso-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/omicaso/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.omicaso-v1.6.5.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7347711054392056906",
-            "name": "Omicaso",
-            "language": "id",
-            "homeUrl": "https://omicaso.org"
-          }
-        ]
-      },
-      {
         "name": "Ota Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.otascans",
         "resources": {
@@ -3672,27 +3630,6 @@
             "name": "Pix Hentai",
             "language": "id",
             "homeUrl": "https://pixhentai.com"
-          }
-        ]
-      },
-      {
-        "name": "Pramramadhan",
-        "packageName": "eu.kanade.tachiyomi.extension.id.pramramadhan",
-        "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pramramadhan-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/pramramadhan/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.pramramadhan-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "637793516114361627",
-            "name": "Pramramadhan",
-            "language": "id",
-            "homeUrl": "https://01.pramramadhan.my.id"
           }
         ]
       },
