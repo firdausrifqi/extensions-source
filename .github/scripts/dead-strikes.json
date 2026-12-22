@@ -1,10 +1,1 @@
-{
-  "mirrorkomik": {
-    "first_dead": "2026-12-22",
-    "last_dead": "2026-12-22",
-    "last_error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>",
-    "name": "MirrorKomik",
-    "strikes": 1,
-    "url": "https://mirrorkomik.info"
-  }
-}
+{}
