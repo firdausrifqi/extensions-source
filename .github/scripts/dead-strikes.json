@@ -1,1 +1,10 @@
-{}
+{
+  "dojingnet": {
+    "first_dead": "2026-12-23",
+    "last_dead": "2026-12-23",
+    "last_error": "The read operation timed out",
+    "name": "Dojing.net",
+    "strikes": 1,
+    "url": "https://dojing.net"
+  }
+}
