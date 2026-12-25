@@ -1,1 +1,18 @@
-{}
+{
+  "komiknesia": {
+    "first_dead": "2026-12-25",
+    "last_dead": "2026-12-25",
+    "last_error": "HTTP 525",
+    "name": "KomikNesia",
+    "strikes": 1,
+    "url": "https://v2.komiknesiaku.com"
+  },
+  "omicaso": {
+    "first_dead": "2026-12-25",
+    "last_dead": "2026-12-25",
+    "last_error": "HTTP 521",
+    "name": "Omicaso",
+    "strikes": 1,
+    "url": "https://omicaso.org"
+  }
+}
