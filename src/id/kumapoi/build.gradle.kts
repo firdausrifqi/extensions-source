@@ -6,12 +6,16 @@ plugins {
 
 keiyoushi {
     name = "KumaPoi"
-    versionCode = 6
+    versionCode = 8
     contentWarning = ContentWarning.NSFW
-    theme = "mangathemesia"
 
     source {
         lang = "id"
         baseUrl = "https://kumapoi.cc"
+    }
+
+    deeplink {
+        path("/manga/..*")
+        path("/read/..*")
     }
 }
