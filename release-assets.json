@@ -71,7 +71,7 @@
   "eu.kanade.tachiyomi.extension.id.komikucom": "df82ce29e16ca84d4d239410d7ecad99a64a663bb7c94696cedbc52b5445fd8d",
   "eu.kanade.tachiyomi.extension.id.komikzoid": "df0d29ea42f765cb2db633475468c9eabccc84fe3517bfa2823ce72cf8d76d8b",
   "eu.kanade.tachiyomi.extension.id.koronaxscan": "6d2e7a3051420ca4afbd09fc0a43e892cd0b0684d415a99d76d99ec3045877b5",
-  "eu.kanade.tachiyomi.extension.id.kumapoi": "f708c1d6671a2427e485ea2b3e133c88d2158a1a533aaf9e5620f7ded9517924",
+  "eu.kanade.tachiyomi.extension.id.kumapoi": "99242faf52c752ee953b1bebb48bf6abe31be64eb2cb6a50f92c4d7a6b9175b4",
   "eu.kanade.tachiyomi.extension.id.kumopoi": "f34a3eafaf8c9153e5ba09906b3026e8635befee20ca9d38dee84adbecca8b52",
   "eu.kanade.tachiyomi.extension.id.kuromanga": "e74086aea3e1386a6c9029843cfd82a206b0b8aa033bc691e234ea9008625e57",
   "eu.kanade.tachiyomi.extension.id.lepoytl": "54a40f69fed34396024d3c7c3d923f1b97afbbf6651e32d9a3d3d3b3fe8b2ee0",
@@ -118,5 +118,6 @@
   "eu.kanade.tachiyomi.extension.id.thrivemoe": "65856863f623635fcb525aab4f0fb867bd1f1b1886e497f6fe772d196cb0c1ec",
   "eu.kanade.tachiyomi.extension.id.westmanga": "416eeaa23596e0b5a8fd29c27bd57ad7c6318cae5fc7eded396bfaf4e7007cf4",
   "eu.kanade.tachiyomi.extension.id.wurmz": "def3ee0de2847a097d520d52a4ba3e01854dd5563037875bb6a3c13f893c69c6",
-  "eu.kanade.tachiyomi.extension.id.yubikiri": "528e4a50cf6c20374a7b8d964fbd9314ac4fff75b9dc0144f9da519f9e6c911b"
+  "eu.kanade.tachiyomi.extension.id.yubikiri": "528e4a50cf6c20374a7b8d964fbd9314ac4fff75b9dc0144f9da519f9e6c911b",
+  "eu.kanade.tachiyomi.extension.id.yukomik": "74eb81eab6d481b653fa6e581a6f066fba4ba4a96f839f4aeb6c159b152e10f0"
 }

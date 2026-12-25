@@ -3003,9 +3003,9 @@
         "name": "KumaPoi",
         "packageName": "eu.kanade.tachiyomi.extension.id.kumapoi",
         "resources": {
-          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumapoi-v1.6.8.apk",
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/2a9e9b5/tachiyomi-id.kumapoi-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/kumapoi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/531e967/tachiyomi-id.kumapoi-v1.6.8.jar"
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/2a9e9b5/tachiyomi-id.kumapoi-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -4016,6 +4016,27 @@
             "name": "Kaguya",
             "language": "id",
             "homeUrl": "https://01.kaguya.re"
+          }
+        ]
+      },
+      {
+        "name": "YuKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.yukomik",
+        "resources": {
+          "apkUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/2a9e9b5/tachiyomi-id.yukomik-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/firdausrifqi/extensions-source@main/src/id/yukomik/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/firdausrifqi/extensions-source/releases/download/2a9e9b5/tachiyomi-id.yukomik-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7155209849044098012",
+            "name": "YuKomik",
+            "language": "id",
+            "homeUrl": "https://v1.yukomik.com"
           }
         ]
       }
